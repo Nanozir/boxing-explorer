@@ -52,7 +52,8 @@ for n, i in enumerate([i for i in ORDER if i in entries], 1):
         e.pop("photo", None)
     data.append(e)
 
-used += [c for c in photos if c["entry"].startswith("hero-") and os.path.exists(c["file"])]
+HEROES = ["hero-3"]  # heroes actually used by index.html
+used += [c for c in photos if c["entry"] in HEROES and os.path.exists(c["file"])]
 json.dump(data, open("data.json", "w"), ensure_ascii=False, separators=(",", ":"))
 json.dump(used, open("credits.json", "w"), ensure_ascii=False, indent=1)
 print(len(data), "entries;", sum(1 for e in data if "photo" in e), "with photos;", len(used), "credits")
