@@ -22,7 +22,7 @@ Last updated: 2026-12-08, Phase 1 in progress.
 
 ## 3. Where things live
 - Local working copy: `/home/claude/boxing-explorer` (cloud container, temporary).
-- GitHub: **not yet created**. The session could not create or get push access to `Nanozir/boxing-explorer`. The user needs to create the empty repo (and/or grant access); then `git remote add origin https://github.com/Nanozir/boxing-explorer && git push -u origin main`.
+- GitHub: https://github.com/Nanozir/boxing-explorer, branch `main`, remote `origin`. The user created it with a one-line README commit, merged with `-X ours`. Push: `git push -q origin main`.
 - Reference project: `Nanozir/materials-explorer` (public), cloned read-only to `/home/claude/nanozir/materials-explorer`.
 - Commit trailers: `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>` and `Claude-Session: https://claude.ai/code/session_01HGSJPud5xGttpBDBwspPtG`. git user.name `NanPan`.
 
