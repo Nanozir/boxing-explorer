@@ -14,6 +14,12 @@ ORDER = ["stance", "guard", "step-and-drag", "pivot", "in-and-out",
          "jump-rope", "bodyweight-circuit", "warm-up-and-care",
          "hand-wraps-and-gloves", "safe-training-space"]
 
+NAMES = {"stance": "Boxing stance", "guard": "The guard", "step-and-drag": "Basic step", "pivot": "The pivot",
+         "in-and-out": "Moving in and out", "jab": "Jab", "cross": "Cross", "lead-hook": "Lead hook", "uppercut": "Uppercut",
+         "one-two": "The 1-2", "one-two-three": "The 1-2-3", "slip-and-counter": "Slip and counter",
+         "shadowboxing": "Shadowboxing", "solo-footwork-drills": "Footwork drills", "jump-rope": "Jump rope",
+         "bodyweight-circuit": "Bodyweight circuit", "warm-up-and-care": "Warm-up and care",
+         "hand-wraps-and-gloves": "Wraps and gloves", "safe-training-space": "Training safely alone"}
 entries = {}
 for f in sorted(glob.glob("research/*.json")):
     for e in json.load(open(f)):
@@ -30,6 +36,9 @@ data, used = [], []
 for n, i in enumerate([i for i in ORDER if i in entries], 1):
     e = entries[i]
     e["no"] = f"{e['category']}-{n:02d}"
+    if i in NAMES and e["name"] != NAMES[i]:
+        if e["name"] not in e.get("aka", []): e.setdefault("aka", []).append(e["name"])
+        e["name"] = NAMES[i]
     e["related"] = [r for r in e.get("related", []) if r in entries and r != i]
     c = by.get(i)
     if c and os.path.exists(c["file"]):
