@@ -40,3 +40,18 @@ Last updated: 2026-12-08, Phase 1 in progress.
 
 ## 5. Progress log
 - 2026-12-08: read brief + BLUEPRINT; local repo; research brief; 4 research agents + 1 photo agent launched.
+- Research done (19 entries). Technique reviewer: 23 fixes (lead-hook weight moves back to rear leg per England Boxing; 1-2 right shoulder shields chin; concussion guidance rewritten with UK grassroots guidelines; slip = outside slip first; units in cm; unsourced claims removed/softened). Unresolved: elbow-lockout warning only coach + general medical sources.
+- Photos: 22 (13 Pexels, 9 Unsplash). Weaker: uppercut (posed), pivot/step/in-and-out (feet/ring shots), one-two(-three) show single punch. Hero = hero-3 (bag, Unsplash).
+- Site: display names shortened in build script (long research names kept as aka). Search tuned (filler words dropped from index, exact alias bonus). Stance foot map: front foot forward, rear ~45° out, heel up; southpaw toggle mirrors it.
+- Visual/UX reviewer subagent run before publishing.
+
+## 6. Design (Phase 1)
+- Ground #0c0c0d, panels #151517/#1c1c1f, ink #f1efea, muted #a3a19b, rules #2b2b2f, one red #e3241b; green/amber only in solo-safety tags.
+- Barlow Condensed 700/800 uppercase headlines + labels; Barlow body. Phosphor icons (regular + bold) from jsdelivr.
+- Square corners, hairlines, no shadows. Gradients only as photo scrims.
+- Signature: category codes (PN-06), "Round N" section headers on detail pages, drill cards with big time/reps, solo tags (Fine alone / Alone, with care / Needs a partner), beginner path (19 steps in 8 stages), drill of the day, stance foot map.
+- Routes: #, #start, #all, #about, #<category key> (stance-guard footwork punches combinations drills conditioning safety), #<entry id>.
+
+## 7. Next
+- Phase 2: films (jab, stance, 1-2, pivot first), design polish against the user's screenshot (ask for it), better photos for uppercut/pivot.
+- Phase 3: Swedish language (add STR.sv + data.sv.json; the language select appears automatically when STR has 2+ languages), round timer, drill of the day page, compare techniques, rules/history.
