@@ -412,7 +412,7 @@
       },
       {
         "mistake": "Long static stretches before training",
-        "why": "Holding a stretch for 60 seconds or more can briefly reduce power; short holds under about 30-45 s show little effect.",
+        "why": "Holding a stretch for 60 seconds or more can briefly reduce strength and power; holds under about 30 seconds usually show little effect.",
         "fix": "Warm up with moving (dynamic) drills; save longer holds for after training."
       },
       {
@@ -431,7 +431,7 @@
         "name": "10-minute RAMP warm-up",
         "description": "Raise (skip or jog on the spot), Mobilise (neck, shoulders, wrists, hips, ankles), Activate (squats, lunges, calf raises), Potentiate (fast shadowboxing bursts).",
         "repsOrTime": "8-12 min before every session",
-        "notes": "Boxing Science keeps the easy aerobic part under 15 minutes."
+        "notes": "Keep it brisk: the aim is to feel warm and loose, not tired, before the real work starts."
       },
       {
         "name": "Desk-break neck and shoulder reset",
@@ -632,7 +632,7 @@
     "drills": [
       {
         "name": "Wrap practice",
-        "description": "Wrap and unwrap each hand using the same steps every time until it takes under 2 minutes per hand.",
+        "description": "Wrap and unwrap each hand using the same steps every time until you can do it smoothly without checking the instructions.",
         "repsOrTime": "3 x each hand",
         "notes": "Do it at home before you ever touch a bag. Roll wraps up afterwards, Velcro inside, and let them dry between uses."
       },
@@ -858,7 +858,7 @@
     ],
     "safetyNotes": {
       "solo": "caution",
-      "text": "Shadowboxing, footwork, skipping and conditioning are fine alone in a clear, non-slip space. Anything with head contact is never solo or with untrained friends; after any blow to the head, stop for the day, get checked (in the UK, call NHS 111) and avoid contact sport for at least 3 weeks.",
+      "text": "Shadowboxing, footwork, skipping and conditioning are fine alone in a clear, non-slip space. Anything with head contact is never solo or with untrained friends. After a knock to the head where concussion is possible: stop for the day, contact a doctor or your local health advice line within 24 hours (NHS 111 in the UK), and return gradually: UK grassroots guidance says no head-contact training before day 15 and no competition before day 21.",
       "stopIf": [
         "after any knock to the head: headache that gets worse, repeated vomiting, confusion, drowsiness, slurred speech, one pupil bigger than the other, weakness or numbness, or a seizure (call emergency services)",
         "dizziness, headache, nausea, heavy sweating with pale clammy skin, or intense thirst in the heat (heat exhaustion: stop, cool down, drink)",
@@ -974,6 +974,16 @@
         "title": "Boxer's Fracture",
         "publisher": "Cleveland Clinic",
         "url": "https://my.clevelandclinic.org/health/diseases/boxers-fracture"
+      },
+      {
+        "title": "UK Concussion Guidelines for Non-Elite (Grassroots) Sport (HTML version, updated November 2024)",
+        "publisher": "Sport and Recreation Alliance / UK Government",
+        "url": "https://sportandrecreation.org.uk/campaigns-and-policy/concussion/concussion-guidelines-for-grassroots-sport-html-version"
+      },
+      {
+        "title": "Landmark concussion guidance for grassroots sport published",
+        "publisher": "GOV.UK",
+        "url": "https://www.gov.uk/government/news/landmark-concussion-guidance-for-grassroots-sport-published"
       }
     ]
   }

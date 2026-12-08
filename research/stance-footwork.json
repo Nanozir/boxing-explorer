@@ -3,7 +3,13 @@
     "id": "stance",
     "name": "Boxing stance (orthodox & southpaw)",
     "category": "ST",
-    "aka": ["boxing stance", "fighting stance", "orthodox stance", "southpaw stance", "on-guard position"],
+    "aka": [
+      "boxing stance",
+      "fighting stance",
+      "orthodox stance",
+      "southpaw stance",
+      "on-guard position"
+    ],
     "level": "beginner",
     "tagline": "The balanced base every punch, step and block starts from.",
     "summary": "Your stance is how you place your feet, legs and body before you do anything else. A good stance keeps you balanced, lets you move in any direction and gives your punches a solid base. Every other entry on this site starts from it.",
@@ -71,27 +77,70 @@
     "safetyNotes": {
       "solo": "yes",
       "text": "Stance practice is safe alone on a flat, non-slippery floor; wear trainers or go barefoot on a mat, not socks on wood. If your knees ache, you are probably too wide or too low, so shorten and raise the stance before continuing.",
-      "stopIf": ["sharp pain in the knee or hip", "pain in the ball of the back foot that does not fade after rest", "dizziness or feeling faint"]
+      "stopIf": [
+        "sharp pain in the knee or hip",
+        "pain in the ball of the back foot that does not fade after rest",
+        "dizziness or feeling faint"
+      ]
     },
-    "equipment": ["none", "mirror or phone camera (optional)", "tape for floor marks (optional)"],
-    "related": ["guard", "step-and-drag", "pivot", "jab", "solo-footwork-drills"],
-    "searchKeywords": ["stance", "boxing stance", "how to stand", "orthodox", "southpaw", "fighting stance", "stance boxing", "stanse", "feet position", "where do my feet go", "left foot forward", "base", "balance"],
+    "equipment": [
+      "none",
+      "mirror or phone camera (optional)",
+      "tape for floor marks (optional)"
+    ],
+    "related": [
+      "guard",
+      "step-and-drag",
+      "pivot",
+      "jab",
+      "solo-footwork-drills"
+    ],
+    "searchKeywords": [
+      "stance",
+      "boxing stance",
+      "how to stand",
+      "orthodox",
+      "southpaw",
+      "fighting stance",
+      "stance boxing",
+      "stanse",
+      "feet position",
+      "where do my feet go",
+      "left foot forward",
+      "base",
+      "balance"
+    ],
     "quiz": [
       {
         "q": "In an orthodox stance, which foot is in front?",
-        "choices": ["Left foot", "Right foot", "Whichever feels comfortable each time", "Both feet side by side"],
+        "choices": [
+          "Left foot",
+          "Right foot",
+          "Whichever feels comfortable each time",
+          "Both feet side by side"
+        ],
         "answer": 0,
         "explain": "Orthodox means left foot and left hand forward. Southpaw is the mirror: right foot forward."
       },
       {
         "q": "What should your back heel do in the stance?",
-        "choices": ["Stay flat and heavy", "Lift slightly so weight is on the ball of the foot", "Point straight at the target", "Lift as high as possible"],
+        "choices": [
+          "Stay flat and heavy",
+          "Lift slightly so weight is on the ball of the foot",
+          "Point straight at the target",
+          "Lift as high as possible"
+        ],
         "answer": 1,
         "explain": "A slightly raised back heel lets you push off quickly and drive your rear punches."
       },
       {
         "q": "Why is a stance with both feet on one straight line a problem?",
-        "choices": ["It looks wrong", "It is too wide", "You lose side-to-side balance", "It makes your punches too strong"],
+        "choices": [
+          "It looks wrong",
+          "It is too wide",
+          "You lose side-to-side balance",
+          "It makes your punches too strong"
+        ],
         "answer": 2,
         "explain": "Feet on a tightrope line give you no sideways base, so you tip over easily."
       }
@@ -105,19 +154,49 @@
       "Quick mirror flip shows the southpaw version."
     ],
     "sources": [
-      {"title": "Boxing Stance 101", "publisher": "ExpertBoxing", "url": "https://expertboxing.com/boxing-stance-101"},
-      {"title": "Perfect Boxing Stance Width", "publisher": "ExpertBoxing", "url": "https://expertboxing.com/perfect-boxing-stance-width"},
-      {"title": "How To Master Balance And Perfect Your Boxing Stance", "publisher": "Evolve MMA", "url": "https://evolve-mma.com/blog/how-to-master-balance-and-perfect-your-boxing-stance/"},
-      {"title": "A Beginner's Guide", "publisher": "Irish Athletic Boxing Association (IABA)", "url": "https://iaba.ie/boxing-rules/a-beginners-guide/"},
-      {"title": "Boxing (Edwin L. Haislet, 1940), Ch. I The Fundamental Position", "publisher": "A.S. Barnes / Internet Archive", "url": "https://ia902704.us.archive.org/35/items/Boxing/Boxing_by_Edwin_Haislet.pdf"},
-      {"title": "Fundamentals of Footwork", "publisher": "Title Boxing", "url": "https://www.titleboxing.com/news/fundamentals-of-footwork"}
+      {
+        "title": "Boxing Stance 101",
+        "publisher": "ExpertBoxing",
+        "url": "https://expertboxing.com/boxing-stance-101"
+      },
+      {
+        "title": "Perfect Boxing Stance Width",
+        "publisher": "ExpertBoxing",
+        "url": "https://expertboxing.com/perfect-boxing-stance-width"
+      },
+      {
+        "title": "How To Master Balance And Perfect Your Boxing Stance",
+        "publisher": "Evolve MMA",
+        "url": "https://evolve-mma.com/blog/how-to-master-balance-and-perfect-your-boxing-stance/"
+      },
+      {
+        "title": "A Beginner's Guide",
+        "publisher": "Irish Athletic Boxing Association (IABA)",
+        "url": "https://iaba.ie/boxing-rules/a-beginners-guide/"
+      },
+      {
+        "title": "Boxing (Edwin L. Haislet, 1940), Ch. I The Fundamental Position",
+        "publisher": "A.S. Barnes / Internet Archive",
+        "url": "https://archive.org/download/Boxing/Boxing_by_Edwin_Haislet.pdf"
+      },
+      {
+        "title": "Fundamentals of Footwork",
+        "publisher": "Title Boxing",
+        "url": "https://www.titleboxing.com/news/fundamentals-of-footwork"
+      }
     ]
   },
   {
     "id": "guard",
     "name": "The guard (hands up, chin down)",
     "category": "ST",
-    "aka": ["guard", "hands up", "high guard", "basic guard", "cover"],
+    "aka": [
+      "guard",
+      "hands up",
+      "high guard",
+      "basic guard",
+      "cover"
+    ],
     "level": "beginner",
     "tagline": "Hands up, chin down, elbows in: your built-in shield.",
     "summary": "The guard is where your hands, elbows and chin sit while you are not punching. It protects your head and body and is also the place every punch starts from and returns to. Learning to keep it, even when tired, is one of the most important beginner habits.",
@@ -165,7 +244,7 @@
     "drills": [
       {
         "name": "Phone and microphone",
-        "description": "Hold your lead hand by your ear like a phone and your rear hand by your chin like a microphone. Shadowbox slow jabs and crosses, returning each hand to the phone or microphone spot after every punch.",
+        "description": "Hold your rear hand against your cheek like a phone and your lead hand up in front of your chin like a microphone. Shadowbox slow jabs and crosses, returning each hand to the phone or microphone spot after every punch.",
         "repsOrTime": "3 x 1 min",
         "notes": "Go slowly; the goal is the return path, not speed."
       },
@@ -185,27 +264,69 @@
     "safetyNotes": {
       "solo": "yes",
       "text": "Holding a guard alone is safe; the only common problem is neck and shoulder tension, so keep the chin tuck gentle and the shoulders relaxed. Never test your guard by having an untrained friend hit you in the head; head contact needs a coach, a supervised partner and proper gear.",
-      "stopIf": ["neck pain or stiffness that keeps getting worse", "tingling or numbness down an arm", "shoulder pain that is sharp rather than tired"]
+      "stopIf": [
+        "neck pain or stiffness that keeps getting worse",
+        "tingling or numbness down an arm",
+        "shoulder pain that is sharp rather than tired"
+      ]
     },
-    "equipment": ["none", "a coin or folded sock (for the coin drill)", "mirror or phone camera (optional)"],
-    "related": ["stance", "jab", "cross", "shadowboxing", "slip-and-counter"],
-    "searchKeywords": ["guard", "hands up", "keep hands up", "chin down", "boxing guard", "how to hold hands", "gaurd", "defence", "defense position", "protect face", "elbows in", "high guard"],
+    "equipment": [
+      "none",
+      "a coin or folded sock (for the coin drill)",
+      "mirror or phone camera (optional)"
+    ],
+    "related": [
+      "stance",
+      "jab",
+      "cross",
+      "shadowboxing",
+      "slip-and-counter"
+    ],
+    "searchKeywords": [
+      "guard",
+      "hands up",
+      "keep hands up",
+      "chin down",
+      "boxing guard",
+      "how to hold hands",
+      "gaurd",
+      "defence",
+      "defense position",
+      "protect face",
+      "elbows in",
+      "high guard"
+    ],
     "quiz": [
       {
         "q": "Where should your rear (right) fist sit in a basic orthodox guard?",
-        "choices": ["Down by your hip", "By your cheek or chin", "Stretched out in front", "On top of your head"],
+        "choices": [
+          "Down by your hip",
+          "By your cheek or chin",
+          "Stretched out in front",
+          "On top of your head"
+        ],
         "answer": 1,
         "explain": "The rear hand stays close to the face, protecting the chin and ready to punch."
       },
       {
         "q": "What should your elbows do?",
-        "choices": ["Flare out wide", "Point down and stay near your ribs", "Point at the target", "Lock straight"],
+        "choices": [
+          "Flare out wide",
+          "Point down and stay near your ribs",
+          "Point at the target",
+          "Lock straight"
+        ],
         "answer": 1,
         "explain": "Elbows down and in protect your body and keep punches starting from a tight position."
       },
       {
         "q": "When do beginners most often drop their hands?",
-        "choices": ["At the start of a round", "When they are tired or right after punching", "Only when standing still", "Never"],
+        "choices": [
+          "At the start of a round",
+          "When they are tired or right after punching",
+          "Only when standing still",
+          "Never"
+        ],
         "answer": 1,
         "explain": "Fatigue and lazy returns after punches are the classic reasons the guard drops."
       }
@@ -218,19 +339,49 @@
       "Clock graphic speeds up to show tiredness; hands start to sag, then reset. Caption: 'punch and back home'."
     ],
     "sources": [
-      {"title": "10 Tips And Drills To Keep Your Hands Up And Maintain Great Defense In Boxing", "publisher": "Evolve MMA", "url": "https://evolve-mma.com/blog/10-tips-and-drills-to-keep-your-hands-up-and-maintain-great-defense-in-boxing/"},
-      {"title": "Boxing Stance 101", "publisher": "ExpertBoxing", "url": "https://expertboxing.com/boxing-stance-101"},
-      {"title": "How To Master Balance And Perfect Your Boxing Stance", "publisher": "Evolve MMA", "url": "https://evolve-mma.com/blog/how-to-master-balance-and-perfect-your-boxing-stance/"},
-      {"title": "A Beginner's Guide", "publisher": "Irish Athletic Boxing Association (IABA)", "url": "https://iaba.ie/boxing-rules/a-beginners-guide/"},
-      {"title": "Boxing Guards 101", "publisher": "Evolve MMA", "url": "https://evolve-mma.com/blog/boxing-guards-101/"},
-      {"title": "Boxing (Edwin L. Haislet, 1940), Ch. I The Fundamental Position", "publisher": "A.S. Barnes / Internet Archive", "url": "https://ia902704.us.archive.org/35/items/Boxing/Boxing_by_Edwin_Haislet.pdf"}
+      {
+        "title": "10 Tips And Drills To Keep Your Hands Up And Maintain Great Defense In Boxing",
+        "publisher": "Evolve MMA",
+        "url": "https://evolve-mma.com/blog/10-tips-and-drills-to-keep-your-hands-up-and-maintain-great-defense-in-boxing/"
+      },
+      {
+        "title": "Boxing Stance 101",
+        "publisher": "ExpertBoxing",
+        "url": "https://expertboxing.com/boxing-stance-101"
+      },
+      {
+        "title": "How To Master Balance And Perfect Your Boxing Stance",
+        "publisher": "Evolve MMA",
+        "url": "https://evolve-mma.com/blog/how-to-master-balance-and-perfect-your-boxing-stance/"
+      },
+      {
+        "title": "A Beginner's Guide",
+        "publisher": "Irish Athletic Boxing Association (IABA)",
+        "url": "https://iaba.ie/boxing-rules/a-beginners-guide/"
+      },
+      {
+        "title": "Boxing Guards 101",
+        "publisher": "Evolve MMA",
+        "url": "https://evolve-mma.com/blog/boxing-guards-101/"
+      },
+      {
+        "title": "Boxing (Edwin L. Haislet, 1940), Ch. I The Fundamental Position",
+        "publisher": "A.S. Barnes / Internet Archive",
+        "url": "https://archive.org/download/Boxing/Boxing_by_Edwin_Haislet.pdf"
+      }
     ]
   },
   {
     "id": "step-and-drag",
     "name": "Basic step (step and drag)",
     "category": "FT",
-    "aka": ["step-drag", "shuffle step", "push step", "step and slide", "basic footwork"],
+    "aka": [
+      "step-drag",
+      "shuffle step",
+      "push step",
+      "step and slide",
+      "basic footwork"
+    ],
     "level": "beginner",
     "tagline": "Move one foot, follow with the other, keep your stance.",
     "summary": "The basic step is how boxers move forward, back and sideways without losing their stance. One foot steps a short distance, the other follows the same distance, and you end up in the same shape you started. It is the core of all boxing footwork.",
@@ -284,7 +435,7 @@
       },
       {
         "name": "Tape line step drill",
-        "description": "Put a strip of tape on the floor. Stand with the tape running between your feet, front toes and back heel either side. Step forward and back along it, checking that your feet stay in the same position relative to the line.",
+        "description": "Put a strip of tape on the floor. Stand with the tape running straight ahead between your feet: front foot just to the left of it, back foot just to the right (orthodox). Step forward and back along it, checking that your feet stay in the same position relative to the line.",
         "repsOrTime": "3 x 1 min",
         "notes": "Shows quickly if your stance narrows or your feet cross."
       },
@@ -298,27 +449,68 @@
     "safetyNotes": {
       "solo": "yes",
       "text": "Fine alone on a flat, dry, non-slippery surface with at least 2 x 2 m of clear space; outdoors, check for holes, roots and loose gravel that can twist an ankle. Wear trainers with a flat sole rather than running shoes with high cushioned heels if you can.",
-      "stopIf": ["sharp pain in the ankle or knee", "your ankle rolls or feels unstable", "pain in the ball of the foot that gets worse"]
+      "stopIf": [
+        "sharp pain in the ankle or knee",
+        "your ankle rolls or feels unstable",
+        "pain in the ball of the foot that gets worse"
+      ]
     },
-    "equipment": ["none", "tape for floor marks (optional)"],
-    "related": ["stance", "in-and-out", "pivot", "solo-footwork-drills", "jab"],
-    "searchKeywords": ["step and drag", "step drag", "footwork", "how to move in boxing", "shuffle", "push step", "step and slide", "foot work", "moving forward boxing", "dont cross feet", "basic step", "stepdrag"],
+    "equipment": [
+      "none",
+      "tape for floor marks (optional)"
+    ],
+    "related": [
+      "stance",
+      "in-and-out",
+      "pivot",
+      "solo-footwork-drills",
+      "jab"
+    ],
+    "searchKeywords": [
+      "step and drag",
+      "step drag",
+      "footwork",
+      "how to move in boxing",
+      "shuffle",
+      "push step",
+      "step and slide",
+      "foot work",
+      "moving forward boxing",
+      "dont cross feet",
+      "basic step",
+      "stepdrag"
+    ],
     "quiz": [
       {
         "q": "You want to step forward. Which foot moves first?",
-        "choices": ["The back foot", "The front foot", "Both at once with a jump", "It does not matter"],
+        "choices": [
+          "The back foot",
+          "The front foot",
+          "Both at once with a jump",
+          "It does not matter"
+        ],
         "answer": 1,
         "explain": "The foot closest to the direction you are going moves first. Forward means front foot first."
       },
       {
         "q": "You are orthodox and want to move to your right. Which foot moves first?",
-        "choices": ["Left foot", "Right foot", "Either foot", "Neither, you pivot"],
+        "choices": [
+          "Left foot",
+          "Right foot",
+          "Either foot",
+          "Neither, you pivot"
+        ],
         "answer": 1,
         "explain": "Your right foot is nearest the right side, so it moves first and the left follows."
       },
       {
         "q": "What is the main thing to avoid when moving sideways?",
-        "choices": ["Keeping your hands up", "Small steps", "Crossing your feet", "Staying on the balls of your feet"],
+        "choices": [
+          "Keeping your hands up",
+          "Small steps",
+          "Crossing your feet",
+          "Staying on the balls of your feet"
+        ],
         "answer": 2,
         "explain": "Crossed feet mean no base: you cannot punch and you are easy to topple."
       }
@@ -332,19 +524,49 @@
       "Ends with a step and a jab as the front foot lands."
     ],
     "sources": [
-      {"title": "Basic Boxing Footwork Drills", "publisher": "ExpertBoxing", "url": "https://expertboxing.com/basic-boxing-footwork-drills"},
-      {"title": "Beginner Footwork Basics Tutorial For Boxing & Kickboxing", "publisher": "FightCamp", "url": "https://blog.joinfightcamp.com/training/beginner-footwork-basics-tutorial-for-boxing-kickboxing/"},
-      {"title": "Footwork: Moving In and Out", "publisher": "MyBoxingCoach", "url": "https://www.myboxingcoach.com/footwork-moving-in-and-out"},
-      {"title": "Boxing (Edwin L. Haislet, 1940), Ch. IV Fundamental Footwork", "publisher": "A.S. Barnes / Internet Archive", "url": "https://ia902704.us.archive.org/35/items/Boxing/Boxing_by_Edwin_Haislet.pdf"},
-      {"title": "Fundamentals of Footwork", "publisher": "Title Boxing", "url": "https://www.titleboxing.com/news/fundamentals-of-footwork"},
-      {"title": "A Beginner's Guide", "publisher": "Irish Athletic Boxing Association (IABA)", "url": "https://iaba.ie/boxing-rules/a-beginners-guide/"}
+      {
+        "title": "Basic Boxing Footwork Drills",
+        "publisher": "ExpertBoxing",
+        "url": "https://expertboxing.com/basic-boxing-footwork-drills"
+      },
+      {
+        "title": "Beginner Footwork Basics Tutorial For Boxing & Kickboxing",
+        "publisher": "FightCamp",
+        "url": "https://blog.joinfightcamp.com/training/beginner-footwork-basics-tutorial-for-boxing-kickboxing/"
+      },
+      {
+        "title": "Footwork: Moving In and Out",
+        "publisher": "MyBoxingCoach",
+        "url": "https://www.myboxingcoach.com/footwork-moving-in-and-out"
+      },
+      {
+        "title": "Boxing (Edwin L. Haislet, 1940), Ch. IV Fundamental Footwork",
+        "publisher": "A.S. Barnes / Internet Archive",
+        "url": "https://archive.org/download/Boxing/Boxing_by_Edwin_Haislet.pdf"
+      },
+      {
+        "title": "Fundamentals of Footwork",
+        "publisher": "Title Boxing",
+        "url": "https://www.titleboxing.com/news/fundamentals-of-footwork"
+      },
+      {
+        "title": "A Beginner's Guide",
+        "publisher": "Irish Athletic Boxing Association (IABA)",
+        "url": "https://iaba.ie/boxing-rules/a-beginners-guide/"
+      }
     ]
   },
   {
     "id": "pivot",
     "name": "The pivot",
     "category": "FT",
-    "aka": ["pivot", "lead-foot pivot", "pivot step", "turn", "swivel"],
+    "aka": [
+      "pivot",
+      "lead-foot pivot",
+      "pivot step",
+      "turn",
+      "swivel"
+    ],
     "level": "beginner",
     "tagline": "Spin on your front foot to change angle without stepping away.",
     "summary": "A pivot turns your whole stance to a new angle by spinning on the ball of your front foot while your back foot swings around. It lets you change direction or get off a straight line without backing up. For beginners it is a simple way to learn that footwork is not only forward and back.",
@@ -360,7 +582,7 @@
       "Stop in a normal stance, now facing a new angle. Start with about 15 degrees, then work up to about 45 degrees.",
       "Practise the other direction too: turn the front foot on the spot and swing the back foot to the right."
     ],
-    "southpaw": "Your right (front) foot is the hinge and your left back foot swings; the most common pivot direction is to your right.",
+    "southpaw": "Your right (front) foot is the hinge and your left (back) foot swings; the mirror of the orthodox default is to swing the back foot to your right.",
     "feelsLike": "A smooth, quiet turn on the ball of the front foot, like a door on a hinge. Your knees stay soft, your front knee feels no twist, and you end up balanced and ready to punch straight away.",
     "commonMistakes": [
       {
@@ -412,27 +634,68 @@
     "safetyNotes": {
       "solo": "caution",
       "text": "Safe alone, but the knee is the weak point: twisting the knee while the foot is planted is a known cause of knee ligament and cartilage injuries. Pivot only on a smooth surface where the ball of your foot can turn (not grippy rubber mats or grass with studs), keep the knee soft and the foot turning with it, and start small.",
-      "stopIf": ["sharp pain in the knee, especially on the inside", "a pop in the knee, or the knee feels like it will give way", "the knee swells, locks or will not straighten", "ankle pain or the ankle rolls"]
+      "stopIf": [
+        "sharp pain in the knee, especially on the inside",
+        "a pop in the knee, or the knee feels like it will give way",
+        "the knee swells, locks or will not straighten",
+        "ankle pain or the ankle rolls"
+      ]
     },
-    "equipment": ["none", "tape for floor marks (optional)"],
-    "related": ["stance", "step-and-drag", "in-and-out", "lead-hook", "solo-footwork-drills"],
-    "searchKeywords": ["pivot", "pivoting", "boxing pivot", "how to turn", "change angle", "pivit", "turn on front foot", "spin around", "lead foot pivot", "angles boxing", "swivel"],
+    "equipment": [
+      "none",
+      "tape for floor marks (optional)"
+    ],
+    "related": [
+      "stance",
+      "step-and-drag",
+      "in-and-out",
+      "lead-hook",
+      "solo-footwork-drills"
+    ],
+    "searchKeywords": [
+      "pivot",
+      "pivoting",
+      "boxing pivot",
+      "how to turn",
+      "change angle",
+      "pivit",
+      "turn on front foot",
+      "spin around",
+      "lead foot pivot",
+      "angles boxing",
+      "swivel"
+    ],
     "quiz": [
       {
         "q": "In an orthodox lead-foot pivot, which foot is the hinge?",
-        "choices": ["The back (right) foot", "The front (left) foot", "Both feet lift together", "Neither, you jump"],
+        "choices": [
+          "The back (right) foot",
+          "The front (left) foot",
+          "Both feet lift together",
+          "Neither, you jump"
+        ],
         "answer": 1,
         "explain": "You spin on the ball of the front foot while the back foot swings around."
       },
       {
         "q": "Why should the front foot turn instead of staying flat and fixed?",
-        "choices": ["It looks better", "To avoid twisting the knee", "To make the pivot bigger", "It does not matter"],
+        "choices": [
+          "It looks better",
+          "To avoid twisting the knee",
+          "To make the pivot bigger",
+          "It does not matter"
+        ],
         "answer": 1,
         "explain": "A planted foot with a turning body twists the knee, which can injure it."
       },
       {
         "q": "What size pivot should a beginner start with?",
-        "choices": ["Small, about 15 degrees", "Always 180 degrees", "At least 90 degrees", "As big as possible"],
+        "choices": [
+          "Small, about 15 degrees",
+          "Always 180 degrees",
+          "At least 90 degrees",
+          "As big as possible"
+        ],
         "answer": 0,
         "explain": "Small pivots build balance first. Work up to about 45 degrees; bigger turns are occasional."
       }
@@ -445,19 +708,49 @@
       "The figure pivots 45 degrees and throws a jab in the new direction, balanced."
     ],
     "sources": [
-      {"title": "Footwork: The Pivot", "publisher": "MyBoxingCoach", "url": "https://www.myboxingcoach.com/footwork-the-pivot/"},
-      {"title": "3 Reasons Why You Should Add Pivoting To Your Boxing Game", "publisher": "Evolve MMA", "url": "https://evolve-mma.com/blog/3-reasons-why-you-should-add-pivoting-to-your-boxing-game/"},
-      {"title": "Basic Boxing Footwork Drills", "publisher": "ExpertBoxing", "url": "https://expertboxing.com/basic-boxing-footwork-drills"},
-      {"title": "Boxing (Edwin L. Haislet, 1940), Ch. II The Turn or Pivot", "publisher": "A.S. Barnes / Internet Archive", "url": "https://ia902704.us.archive.org/35/items/Boxing/Boxing_by_Edwin_Haislet.pdf"},
-      {"title": "Knee Sprains and Related Injuries", "publisher": "MSD Manual (Consumer Version)", "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/sprains-and-other-soft-tissue-injuries/knee-sprains-and-related-injuries"},
-      {"title": "Knee injuries", "publisher": "Better Health Channel (Victoria State Government)", "url": "https://betterhealth.vic.gov.au/health/conditionsandtreatments/knee-injuries"}
+      {
+        "title": "Footwork: The Pivot",
+        "publisher": "MyBoxingCoach",
+        "url": "https://www.myboxingcoach.com/footwork-the-pivot/"
+      },
+      {
+        "title": "3 Reasons Why You Should Add Pivoting To Your Boxing Game",
+        "publisher": "Evolve MMA",
+        "url": "https://evolve-mma.com/blog/3-reasons-why-you-should-add-pivoting-to-your-boxing-game/"
+      },
+      {
+        "title": "Basic Boxing Footwork Drills",
+        "publisher": "ExpertBoxing",
+        "url": "https://expertboxing.com/basic-boxing-footwork-drills"
+      },
+      {
+        "title": "Boxing (Edwin L. Haislet, 1940), Ch. II The Turn or Pivot",
+        "publisher": "A.S. Barnes / Internet Archive",
+        "url": "https://archive.org/download/Boxing/Boxing_by_Edwin_Haislet.pdf"
+      },
+      {
+        "title": "Knee Sprains and Related Injuries",
+        "publisher": "MSD Manual (Consumer Version)",
+        "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/sprains-and-other-soft-tissue-injuries/knee-sprains-and-related-injuries"
+      },
+      {
+        "title": "Knee injuries",
+        "publisher": "Better Health Channel (Victoria State Government)",
+        "url": "https://betterhealth.vic.gov.au/health/conditionsandtreatments/knee-injuries"
+      }
     ]
   },
   {
     "id": "in-and-out",
     "name": "Moving in and out",
     "category": "FT",
-    "aka": ["in and out", "in-and-out footwork", "hit and move", "stepping in and out", "range control"],
+    "aka": [
+      "in and out",
+      "in-and-out footwork",
+      "hit and move",
+      "stepping in and out",
+      "range control"
+    ],
     "level": "beginner",
     "tagline": "Step in to punch, step out before anything comes back.",
     "summary": "Moving in and out means stepping into punching range, throwing, and stepping back out again. It uses the basic step at speed and teaches you to control distance, which is the base of both offence and defence. It is easy to practise alone.",
@@ -505,7 +798,7 @@
     "drills": [
       {
         "name": "Tape-line in and out",
-        "description": "Put two tape lines on the floor about 30 cm apart. Start with your front foot on the back line. Step in so your front foot reaches the front line, jab, step back out to the back line.",
+        "description": "Put two tape lines on the floor about 20-30 cm apart (roughly one foot length). Start with your front foot on the back line. Step in so your front foot reaches the front line, jab, step back out to the back line.",
         "repsOrTime": "3 x 1 min, 30 s rest",
         "notes": "Count reps per minute only after the form is clean."
       },
@@ -525,27 +818,69 @@
     "safetyNotes": {
       "solo": "yes",
       "text": "Fine alone in a clear space at least 2-3 m long on a flat, dry floor; check behind you before stepping back, since tripping backwards is the main risk. Punch the air or a proper bag, never a wall, tree or other hard object.",
-      "stopIf": ["sharp pain in the ankle, knee or calf", "your ankle rolls or you trip", "dizziness or feeling faint"]
+      "stopIf": [
+        "sharp pain in the ankle, knee or calf",
+        "your ankle rolls or you trip",
+        "dizziness or feeling faint"
+      ]
     },
-    "equipment": ["none", "tape for floor marks (optional)", "heavy bag (optional)"],
-    "related": ["step-and-drag", "stance", "jab", "one-two", "solo-footwork-drills"],
-    "searchKeywords": ["in and out", "moving in and out", "in-out footwork", "hit and move", "step in step out", "distance boxing", "range", "in n out", "how to get close", "how to back off", "stepping back boxing", "hit and run"],
+    "equipment": [
+      "none",
+      "tape for floor marks (optional)",
+      "heavy bag (optional)"
+    ],
+    "related": [
+      "step-and-drag",
+      "stance",
+      "jab",
+      "one-two",
+      "solo-footwork-drills"
+    ],
+    "searchKeywords": [
+      "in and out",
+      "moving in and out",
+      "in-out footwork",
+      "hit and move",
+      "step in step out",
+      "distance boxing",
+      "range",
+      "in n out",
+      "how to get close",
+      "how to back off",
+      "stepping back boxing",
+      "hit and run"
+    ],
     "quiz": [
       {
         "q": "When you move out (backwards), which foot moves first?",
-        "choices": ["Front foot", "Back foot", "Both together with a jump", "Neither, you lean back"],
+        "choices": [
+          "Front foot",
+          "Back foot",
+          "Both together with a jump",
+          "Neither, you lean back"
+        ],
         "answer": 1,
         "explain": "Push off the front foot and let the back foot step back first, then the front follows."
       },
       {
         "q": "What should carry you into range?",
-        "choices": ["Leaning your head forward", "Your feet, with the back foot pushing", "A big jump", "Reaching with your arm"],
+        "choices": [
+          "Leaning your head forward",
+          "Your feet, with the back foot pushing",
+          "A big jump",
+          "Reaching with your arm"
+        ],
         "answer": 1,
         "explain": "The feet carry the body in; leaning the head forward leaves it in range and off balance."
       },
       {
         "q": "How far should you step out?",
-        "choices": ["As far as possible", "Just enough to be out of range", "Not at all", "Until you hit a wall"],
+        "choices": [
+          "As far as possible",
+          "Just enough to be out of range",
+          "Not at all",
+          "Until you hit a wall"
+        ],
         "answer": 1,
         "explain": "Small, purposeful steps save energy and keep you close enough to come back in."
       }
@@ -558,12 +893,36 @@
       "Rhythm montage: quick in-out, pause, double jab and out. Caption: 'small, quick, with purpose'."
     ],
     "sources": [
-      {"title": "Footwork: Moving In and Out", "publisher": "MyBoxingCoach", "url": "https://www.myboxingcoach.com/footwork-moving-in-and-out"},
-      {"title": "Beginner Footwork Basics Tutorial For Boxing & Kickboxing", "publisher": "FightCamp", "url": "https://blog.joinfightcamp.com/training/beginner-footwork-basics-tutorial-for-boxing-kickboxing/"},
-      {"title": "Basic Boxing Footwork Strategy", "publisher": "ExpertBoxing", "url": "https://expertboxing.com/basic-boxing-footwork-strategy"},
-      {"title": "Basic Boxing Footwork Drills", "publisher": "ExpertBoxing", "url": "https://expertboxing.com/basic-boxing-footwork-drills"},
-      {"title": "Boxing (Edwin L. Haislet, 1940), Ch. IV Fundamental Footwork", "publisher": "A.S. Barnes / Internet Archive", "url": "https://ia902704.us.archive.org/35/items/Boxing/Boxing_by_Edwin_Haislet.pdf"},
-      {"title": "Fundamentals of Footwork", "publisher": "Title Boxing", "url": "https://www.titleboxing.com/news/fundamentals-of-footwork"}
+      {
+        "title": "Footwork: Moving In and Out",
+        "publisher": "MyBoxingCoach",
+        "url": "https://www.myboxingcoach.com/footwork-moving-in-and-out"
+      },
+      {
+        "title": "Beginner Footwork Basics Tutorial For Boxing & Kickboxing",
+        "publisher": "FightCamp",
+        "url": "https://blog.joinfightcamp.com/training/beginner-footwork-basics-tutorial-for-boxing-kickboxing/"
+      },
+      {
+        "title": "Basic Boxing Footwork Strategy",
+        "publisher": "ExpertBoxing",
+        "url": "https://expertboxing.com/basic-boxing-footwork-strategy"
+      },
+      {
+        "title": "Basic Boxing Footwork Drills",
+        "publisher": "ExpertBoxing",
+        "url": "https://expertboxing.com/basic-boxing-footwork-drills"
+      },
+      {
+        "title": "Boxing (Edwin L. Haislet, 1940), Ch. IV Fundamental Footwork",
+        "publisher": "A.S. Barnes / Internet Archive",
+        "url": "https://archive.org/download/Boxing/Boxing_by_Edwin_Haislet.pdf"
+      },
+      {
+        "title": "Fundamentals of Footwork",
+        "publisher": "Title Boxing",
+        "url": "https://www.titleboxing.com/news/fundamentals-of-footwork"
+      }
     ]
   }
 ]

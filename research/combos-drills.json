@@ -20,7 +20,7 @@
       "Throw the jab: shoot your left fist straight out from your chin, turning the fist over at the end. You can take a small step forward with your front foot as it lands.",
       "Let your back foot slide up the same small distance so your stance stays the same width.",
       "As the jab hand snaps back to your chin, start the cross: push off the ball of your right foot and turn your right heel out, turning the hips and shoulders.",
-      "Drive your right fist straight out from your chin. Bend your knees slightly and keep your chin tucked behind your left shoulder.",
+      "Drive your right fist straight out from your chin. Bend your knees slightly and keep your chin tucked down; your right shoulder rises as the arm extends and helps shield it.",
       "Bring the right hand straight back to your chin along the same line. Both hands end up in guard and your feet are back in stance.",
       "Breathe out sharply on each punch (a short 'tss, tss').",
       "In shadowboxing, stop just short of a fully straight arm. Reach with the fist, not by snapping the elbow straight."
@@ -209,8 +209,8 @@
     "analogy": "It's like a swing door: the cross pushes the door one way, and the hook is the door swinging back on its own.",
     "howToDoIt": [
       "Throw a clean 1-2 (step in with the jab, slide the back foot up, turn the rear heel out on the cross).",
-      "As the cross comes back to your chin, let your weight settle back toward the middle; the left side of your body is now 'loaded'.",
-      "For the hook, don't step. Turn on the ball of your front foot (front heel lifts and turns out) and turn your left hip and shoulder toward the target.",
+      "As the cross lands, your weight is a little more on your front leg, so your left side is 'loaded'. The hook will move it back toward your rear leg.",
+      "For the hook, don't step. Turn on the ball of your front foot (front heel lifts and turns out, toes turn in) and turn your left hip and shoulder toward the target.",
       "Your left arm stays bent at roughly a right angle, elbow up behind the fist, fist travelling across at chin height. The arm stays still relative to your body; the body turn moves it.",
       "Keep your right glove glued to your right cheek and your chin tucked during the hook.",
       "Return the left hand to guard by the shortest route and reset to your stance.",
@@ -226,7 +226,7 @@
       },
       {
         "mistake": "Dropping the right hand during the hook.",
-        "why": "A real opponent's left hook or right hand lands right where your hand should be.",
+        "why": "Your right side is open while your left hand is away, and that is exactly where a real opponent's left hook lands.",
         "fix": "Cue: 'right glove on the phone'. Keep it pressed to your right cheek until the hook is back."
       },
       {
@@ -385,9 +385,9 @@
     "analogy": "It's like stepping out of the way of a door someone swings open: you move just enough that it misses you, and you're already in position to walk through.",
     "howToDoIt": [
       "Start in your stance, guard up, eyes looking forward (at an imaginary opponent's chest and shoulders, not the floor).",
-      "Picture the jab coming at your face. Bend both knees a little and turn your shoulders and hips slightly to the right, so your head moves a few inches right, just outside the punch.",
+      "Picture the jab coming at your face. Bend both knees a little and turn your shoulders and hips slightly to the right, so your head moves a few centimetres (about a hand's width) to the right, just outside the punch.",
       "Your weight shifts onto your right (back) leg. Keep both hands up; your right glove stays by your chin.",
-      "Move only a few inches: enough to make the punch miss, not a big lean. Your head should stay inside the width of your feet.",
+      "Move only a few centimetres: enough to make the punch miss, not a big lean. Your head should stay inside the width of your feet.",
       "Unwind straight away: push off the right foot, turn the heel out and throw the cross over the imaginary jab.",
       "Return the cross to your chin and reset to your normal stance and height.",
       "Breathe out on the slip and on the punch."
@@ -397,13 +397,13 @@
     "commonMistakes": [
       {
         "mistake": "Bending at the waist (bowing sideways or forward).",
-        "why": "You lose balance, can't see, can't punch back and put your head where uppercuts and knees go.",
+        "why": "You lose balance, can't see, can't punch back and drop your head into the path of uppercuts.",
         "fix": "Bend the knees, not the back. Imagine a book balanced on your head that must not slide off."
       },
       {
         "mistake": "Slipping too far (big lean).",
         "why": "You end up off balance and too far away to counter.",
-        "fix": "Keep your head inside your feet. Only a few inches is needed."
+        "fix": "Keep your head inside your feet. Only a few centimetres is needed."
       },
       {
         "mistake": "Moving only the head ('head wobble').",
@@ -424,7 +424,7 @@
     "drills": [
       {
         "name": "Rope line slip-cross",
-        "description": "Tie a light rope or string tight across the room at about chin height. Stand with the rope next to your left cheek. Slip right so your head moves away from the rope line, throw a cross, reset. Then walk along the rope doing the same.",
+        "description": "Tie a light rope or string tight at about chin height so it runs straight ahead of you, in the direction you face. Stand with the rope just touching your left cheek: it shows the path of the jab. Slip right so your head moves away from the rope, throw a cross, reset. Then step forward along the rope and repeat.",
         "repsOrTime": "3 x 1 min, 1 min rest",
         "notes": "The rope shows the line of the punch. Bend your knees, don't drop too low."
       },
@@ -432,7 +432,7 @@
         "name": "Mirror line check",
         "description": "Put a strip of tape vertically down the middle of a mirror. Stand so the tape lines up with your nose. Slip so your head moves just off the line, throw the cross, come back to the line.",
         "repsOrTime": "3 x 10 slow reps",
-        "notes": "Checks that you move a few inches, not a big lean, and that your head stays level."
+        "notes": "Checks that you move a few centimetres, not a big lean, and that your head stays level."
       },
       {
         "name": "Call-out shadow slips",
@@ -490,7 +490,7 @@
           "Forward into it"
         ],
         "answer": 0,
-        "explain": "The outside slip moves your head a few inches right, loading your back leg for a cross."
+        "explain": "The outside slip moves your head a few centimetres to the right, loading your back leg for a cross."
       },
       {
         "q": "What should bend when you slip?",
@@ -517,7 +517,7 @@
     ],
     "storyboard": [
       "A ghost opponent throws a slow jab toward the figure's face; a dotted line marks the punch path.",
-      "The figure bends the knees and turns slightly right; the head slides a few inches off the dotted line.",
+      "The figure bends the knees and turns slightly right; the head slides a few centimetres off the dotted line.",
       "Close-up: weight arrow moves onto the back leg; label 'coiled'.",
       "The figure unwinds into a cross over the ghost's jab.",
       "Wrong versions flash in red: bending at the waist, big lean, dropped hands.",
@@ -590,7 +590,7 @@
       "Don't snap your elbows to fully locked on straight punches; stop just short.",
       "Keep the pace at a level where your form stays clean. If form breaks down, slow down."
     ],
-    "southpaw": "Stand right foot forward; your jab is the right hand, your cross the left, and lateral movement is usually practised toward your right (away from an orthodox opponent's power hand).",
+    "southpaw": "Stand right foot forward; your jab is the right hand and your cross the left. Practise moving to both sides, exactly as an orthodox boxer does.",
     "feelsLike": "Relaxed shoulders, light feet, steady breathing. You should feel warm and working, not wrecked. Punches feel snappy and return quickly; you feel in control of your balance at all times.",
     "commonMistakes": [
       {
@@ -641,7 +641,7 @@
     ],
     "safetyNotes": {
       "solo": "yes",
-      "text": "One of the safest boxing activities to do alone. Use a clear, non-slip space, warm up first, and don't snap elbows locked. Don't shadowbox holding dumbbells: the extra weight on a fast, straightening arm loads the elbow and shoulder joints.",
+      "text": "One of the safest boxing activities to do alone. Use a clear, non-slip space, warm up first, and don't snap elbows locked. Coaches differ on shadowboxing with light hand weights; as a beginner, leave them out until your form is solid, because extra weight on a fast, straightening arm adds strain to the elbows and shoulders, and heavier weights raise the joint risk.",
       "stopIf": [
         "sharp pain or a pop in the elbow or shoulder",
         "chest pain or unusual breathlessness",
@@ -697,7 +697,7 @@
           "One 20-minute round at full speed",
           "3 x 2 min rounds with 1 min rest, each with a goal",
           "30 seconds of punching",
-          "Rounds holding dumbbells"
+          "Rounds holding heavy dumbbells"
         ],
         "answer": 1,
         "explain": "Short timed rounds, each with one goal, keep form clean. Build to 3 x 3 min."
@@ -762,6 +762,11 @@
         "title": "How to Do Shadowboxing: The Essentials",
         "publisher": "Boxing News",
         "url": "https://boxingnewsonline.net/features/how-to-do-shadowboxing-the-essentials/"
+      },
+      {
+        "title": "Flo Master's 3 Reasons to Shadowbox With Hand Weights (light weights only; heavier weights risk joint injury)",
+        "publisher": "FightCamp",
+        "url": "https://blog.joinfightcamp.com/training/flo-masters-3-reasons-to-shadowbox-with-hand-weights/"
       }
     ]
   },
@@ -783,7 +788,7 @@
     "whatItIs": "Short, timed drills where you step and drag along marked lines and shapes. The core rule: the foot closest to where you're going moves first, the other foot follows the same distance, and your feet never cross or come together. The tape lets you see whether your stance stays the same width. Coaches differ on step size: some say just a few centimetres, others a bit more; start small, about half a foot length or less.",
     "analogy": "Think of your feet as the two wheels of a bicycle frame: they move together and the distance between them never changes, whichever way you ride.",
     "howToDoIt": [
-      "Put a strip of tape about 2-3 m long on the floor. Stand in stance with the line running between your feet, front toes and back heel roughly on it.",
+      "Put a strip of tape about 2-3 m long on the floor. Stand in stance with the line running straight ahead between your feet: front foot just to the left of it, back foot just to the right (orthodox).",
       "Forward: push off the ball of the back foot, step the front foot a short distance (about half a foot length), then slide the back foot up the same distance.",
       "Backward: push off the front foot, step the back foot back first, then slide the front foot back the same distance.",
       "Left: step the left (front) foot left first, then the right foot follows. Right: step the right (back) foot right first, then the left follows.",
