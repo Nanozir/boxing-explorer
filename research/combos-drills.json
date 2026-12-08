@@ -1,0 +1,572 @@
+[
+  {
+    "id": "one-two",
+    "name": "The 1-2 (jab-cross)",
+    "category": "CM",
+    "aka": ["the one-two", "1-2", "jab-cross", "jab and right hand", "straight left, straight right"],
+    "level": "beginner",
+    "tagline": "Jab, then cross: the first and most useful combination.",
+    "summary": "The 1-2 is a jab followed straight away by a cross. The jab finds the range and sets things up; the cross carries your power. Almost every other combination is built on top of it, so learn it before anything else.",
+    "whatItIs": "Two straight punches thrown one after the other: the lead hand (1) and then the rear hand (2). Keep the jab light and quick and save your body weight for the cross. The key link is timing: the cross starts as the jab is coming back, so one hand is always near your face.",
+    "analogy": "Think of a door knock followed by a push: the light knock (jab) tells you the door is there, then the push (cross) uses your whole body to open it.",
+    "howToDoIt": [
+      "Start in your stance with your guard up, knees soft and eyes on an imaginary target at chin height.",
+      "Throw the jab: shoot your left fist straight out from your chin, turning the fist over at the end. You can take a small step forward with your front foot as it lands.",
+      "Let your back foot slide up the same small distance so your stance stays the same width.",
+      "As the jab hand snaps back to your chin, start the cross: push off the ball of your right foot and turn your right heel out, turning the hips and shoulders.",
+      "Drive your right fist straight out from your chin. Bend your knees slightly and keep your chin tucked behind your left shoulder.",
+      "Bring the right hand straight back to your chin along the same line. Both hands end up in guard and your feet are back in stance.",
+      "Breathe out sharply on each punch (a short 'tss, tss').",
+      "In shadowboxing, stop just short of a fully straight arm. Reach with the fist, not by snapping the elbow straight."
+    ],
+    "southpaw": "Everything mirrors: the jab is your right hand, the cross is your left, and it is your left heel that turns out on the 2.",
+    "feelsLike": "The jab feels light and fast; the cross feels like it starts from the floor, with your back calf and hip turning together. Your weight moves a little forward, but you still feel balanced over both feet and could throw again straight away.",
+    "commonMistakes": [
+      {
+        "mistake": "Dropping the left hand while throwing the cross.",
+        "why": "Your chin is open on the side where a real opponent's right hand lands.",
+        "fix": "Cue: 'jab comes home first'. The left glove is back at your chin before the right hand is fully out."
+      },
+      {
+        "mistake": "No rear-foot pivot on the cross (arm-only punch).",
+        "why": "Power comes from the legs and hips. Without the pivot the cross is weak and strains the shoulder.",
+        "fix": "Turn the right heel out 'like squashing a bug' and let the hip follow it."
+      },
+      {
+        "mistake": "Lunging or diving forward with the head over the front foot.",
+        "why": "You lose balance, can't throw again and are easy to hit or push off balance.",
+        "fix": "Keep your head roughly over your front knee, not past it. Move your feet to get closer; don't reach with your upper body."
+      },
+      {
+        "mistake": "Pausing between the two punches (jab... cross).",
+        "why": "A gap lets the opponent react; the 1-2 works because the second punch arrives while they deal with the first.",
+        "fix": "Say 'one-two' fast out loud. The cross leaves as the jab returns."
+      },
+      {
+        "mistake": "Elbow flaring out to the side on the cross.",
+        "why": "The punch curves, telegraphs and can jar the wrist.",
+        "fix": "Keep the elbow pointing down and the fist travelling in a straight line from your chin to the target."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Slow-motion mirror 1-2",
+        "description": "Stand side-on to a mirror. Throw the 1-2 in slow motion, checking: left hand back before right is out, right heel turns, chin tucked, both hands home.",
+        "repsOrTime": "3 x 10 slow reps",
+        "notes": "Speed comes later. If one check fails, do the next rep slower."
+      },
+      {
+        "name": "Step-in 1-2, step-out",
+        "description": "Step in with the jab, slide the back foot up, throw the cross, then step back out of range with the back foot first. Repeat continuously.",
+        "repsOrTime": "3 x 1 min, 1 min rest",
+        "notes": "Stay relaxed; snap punches, don't push them."
+      },
+      {
+        "name": "Doubling up",
+        "description": "Alternate 1-2, then 1-1-2 (double jab, cross). Keeps the hands working in rhythm and stops you always throwing the same pattern.",
+        "repsOrTime": "2 x 2 min, 1 min rest",
+        "notes": "Return to full guard after every combination before starting the next."
+      }
+    ],
+    "safetyNotes": {
+      "solo": "yes",
+      "text": "Fine alone as shadowboxing in a clear space. Do not snap your arm to a fully locked elbow when punching the air; stop the fist slightly short. Use hand wraps and gloves only if you move on to a heavy bag.",
+      "stopIf": ["sharp pain or a 'pop' in the elbow", "pain at the front of the shoulder when the cross extends", "wrist pain (on a bag)", "dizziness or feeling faint"]
+    },
+    "equipment": ["none", "mirror (optional)"],
+    "related": ["jab", "cross", "stance", "guard", "pivot", "one-two-three", "shadowboxing"],
+    "searchKeywords": ["one two", "1-2", "jab cross", "one-two combo", "1 2 combo", "jab and cross", "first combination", "left right punch", "basic combo", "jab cros", "onetwo", "straight punches combo"],
+    "quiz": [
+      {
+        "q": "When should the cross start in a 1-2?",
+        "choices": ["As the jab hand is coming back", "After the jab hand has rested at your chin for a second", "At exactly the same time as the jab", "Only after a step backward"],
+        "answer": 0,
+        "explain": "The cross leaves as the jab returns, so there is no gap and one hand is always protecting your face."
+      },
+      {
+        "q": "Where should most of the power in the 1-2 come from?",
+        "choices": ["The jab", "The cross, driven by the rear foot and hips", "Swinging both arms hard", "Leaning the head forward"],
+        "answer": 1,
+        "explain": "Keep the jab light and fast. The cross uses the turn of the rear foot, hips and shoulders."
+      },
+      {
+        "q": "In shadowboxing, how straight should your arm get?",
+        "choices": ["Snapped fully straight every time", "Bent at 90 degrees", "Almost straight, without snapping the elbow locked", "It doesn't matter"],
+        "answer": 2,
+        "explain": "Punching air has nothing to stop the arm, so snapping to a locked elbow can hyperextend it. Reach with the fist and stop just short."
+      }
+    ],
+    "storyboard": [
+      "A figure in stance, guard up; a small label 'orthodox' and a target circle at chin height.",
+      "The jab shoots out; a highlight shows the front foot stepping and the back foot sliding up.",
+      "Split view: the jab returning while the cross starts; a timing bar shows them overlap.",
+      "Close-up of the rear heel turning out, with an arrow from foot to hip to shoulder to fist.",
+      "Both hands back at the chin; a 'tss tss' breath bubble for each punch.",
+      "Red 'X' replay of a dropped left hand and a lunging head, then the corrected version."
+    ],
+    "sources": [
+      {"title": "How to Throw a One-Two Punch Combination", "publisher": "ExpertBoxing", "url": "https://expertboxing.com/how-to-throw-a-one-two-punch-combination"},
+      {"title": "7 Basic Boxing Combinations", "publisher": "ExpertBoxing", "url": "https://expertboxing.com/7-basic-boxing-combinations"},
+      {"title": "Boxing Combos Every Beginner Should Learn First", "publisher": "Evolve MMA", "url": "https://evolve-mma.com/blog/boxing-combos-every-beginner-should-learn-first/"},
+      {"title": "Boxing 101: 2-Punch Combos", "publisher": "FightCamp", "url": "https://blog.joinfightcamp.com/training/boxing-101-2-punch-combos/"},
+      {"title": "Boxing Coaching Handbook Part 1 (straight lead and rear hand, pp. 73-76)", "publisher": "England Boxing", "url": "https://www.englandboxing.org/wp-content/uploads/2022/03/EB_Boxing-Coaching-Handbook-Part-1_v8-002.pdf"},
+      {"title": "How to Throw a Straight Punch", "publisher": "ExpertBoxing", "url": "https://expertboxing.com/how-to-throw-a-straight-punch"},
+      {"title": "How to Shadow Box Like a Champ (tips from coach Aaron Sloan)", "publisher": "The Art of Manliness", "url": "https://www.artofmanliness.com/strength/fitness/how-to-shadow-box-like-a-champ/"}
+    ]
+  },
+  {
+    "id": "one-two-three",
+    "name": "The 1-2-3 (jab-cross-hook)",
+    "category": "CM",
+    "aka": ["1-2-3", "jab-cross-hook", "one-two-three", "jab, right hand, left hook"],
+    "level": "beginner",
+    "tagline": "Add a lead hook after the 1-2, using the cross's turn.",
+    "summary": "The 1-2-3 adds a lead hook to the end of the 1-2. The cross turns your body one way; the hook turns it back, so the three punches flow like a pendulum. Learn it only once your 1-2 is smooth and balanced.",
+    "whatItIs": "A jab, a cross and a lead (left) hook, thrown as one smooth chain. The jab and cross cover the distance, so the hook is thrown in place without a new step. The hook is a short, bent-arm punch that comes from the side, powered by turning on the front foot and hip.",
+    "analogy": "It's like a swing door: the cross pushes the door one way, and the hook is the door swinging back on its own.",
+    "howToDoIt": [
+      "Throw a clean 1-2 (step in with the jab, slide the back foot up, turn the rear heel out on the cross).",
+      "As the cross comes back to your chin, let your weight settle back toward the middle; the left side of your body is now 'loaded'.",
+      "For the hook, don't step. Turn on the ball of your front foot (front heel lifts and turns out) and turn your left hip and shoulder toward the target.",
+      "Your left arm stays bent at roughly a right angle, elbow up behind the fist, fist travelling across at chin height. The arm stays still relative to your body; the body turn moves it.",
+      "Keep your right glove glued to your right cheek and your chin tucked during the hook.",
+      "Return the left hand to guard by the shortest route and reset to your stance.",
+      "Breathe out on each punch. Throw the hook a little lighter than the cross so a miss doesn't spin you off balance."
+    ],
+    "southpaw": "Everything mirrors: right jab, left cross, then a right (lead) hook turning on your right front foot.",
+    "feelsLike": "A pendulum: the cross turns your hips one way and the hook turns them back. The hook should feel short and tight, with the turn coming from your front foot and hip, not a big arm swing. You finish balanced and could throw again.",
+    "commonMistakes": [
+      {
+        "mistake": "Winding the hook back (pulling the elbow behind you before throwing).",
+        "why": "It telegraphs the punch and leaves your face open.",
+        "fix": "Start the hook from where your hand is in guard. Turn the body; don't wind up the arm."
+      },
+      {
+        "mistake": "Dropping the right hand during the hook.",
+        "why": "A real opponent's left hook or right hand lands right where your hand should be.",
+        "fix": "Cue: 'right glove on the phone'. Keep it pressed to your right cheek until the hook is back."
+      },
+      {
+        "mistake": "Swinging a wide, straight-armed hook.",
+        "why": "It's slow, easy to see and strains the shoulder and elbow.",
+        "fix": "Keep the elbow bent to about 90 degrees and the punch short. If the elbow straightens, the hook is too wide."
+      },
+      {
+        "mistake": "Stepping again on the hook or hooking off unbalanced feet.",
+        "why": "You overreach and lose the power from the front-foot pivot.",
+        "fix": "Cover distance with the 1-2, then pivot in place for the 3. Pause after each rep and check that your feet are back in stance."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Build-up ladder",
+        "description": "Throw a 1, reset; 1-2, reset; 1-2-3, reset. Repeat the ladder slowly, then at medium speed.",
+        "repsOrTime": "3 x 2 min, 1 min rest",
+        "notes": "Only speed up when every rep finishes in a balanced stance with both hands home."
+      },
+      {
+        "name": "Pendulum hip drill",
+        "description": "Hands in guard, no real punches: turn the rear heel and hip for the cross, then the front heel and hip for the hook. Then add the arms.",
+        "repsOrTime": "2 x 20 turns",
+        "notes": "Teaches where the hook's power comes from before adding the arm."
+      },
+      {
+        "name": "1-2-3 and move",
+        "description": "Throw the 1-2-3, then take two steps to the side or back (step and drag) before the next one.",
+        "repsOrTime": "3 x 2 min, 1 min rest",
+        "notes": "Stops you standing still after a combination."
+      }
+    ],
+    "safetyNotes": {
+      "solo": "yes",
+      "text": "Fine alone as shadowboxing. Keep the hook short and controlled; big swings into air load the shoulder and elbow. Don't throw full-power hooks at a bag without wraps and gloves.",
+      "stopIf": ["sharp pain in the front shoulder or elbow", "knee pain on the front-foot pivot", "twisting pain in the lower back", "dizziness"]
+    },
+    "equipment": ["none", "mirror (optional)"],
+    "related": ["one-two", "lead-hook", "jab", "cross", "pivot", "guard", "shadowboxing"],
+    "searchKeywords": ["1-2-3", "one two three", "jab cross hook", "123 combo", "three punch combo", "left hook combo", "hook after cross", "jab cross hok", "basic boxing combination", "triple combo", "123 boxing"],
+    "quiz": [
+      {
+        "q": "Why does the lead hook follow the cross so naturally?",
+        "choices": ["Because the cross turns your body one way and the hook turns it back", "Because you take a big step for the hook", "Because the hook uses the same arm", "It doesn't; they are unrelated"],
+        "answer": 0,
+        "explain": "The cross loads your left side; the hook unwinds it, like a pendulum swinging back."
+      },
+      {
+        "q": "What should the right hand do while you throw the hook?",
+        "choices": ["Drop to your hip for balance", "Stay pressed to your right cheek", "Reach forward", "Wind back"],
+        "answer": 1,
+        "explain": "Keep the right glove at your cheek: that side of your head is exposed while the left hand is away."
+      },
+      {
+        "q": "Where does the hook's power mainly come from?",
+        "choices": ["Swinging a straight arm", "Turning on the front foot and hip", "Jumping forward", "Leaning the head"],
+        "answer": 1,
+        "explain": "Turn the front foot and hip; the bent arm just goes along with the body."
+      }
+    ],
+    "storyboard": [
+      "Recap: a quick 1-2 with a 'pendulum' arc drawn over the hips.",
+      "The cross ends; the arc swings back as the front heel turns out.",
+      "Top-down view of the hook: bent arm at 90 degrees, path drawn as a short curve.",
+      "Close-up of the right glove staying on the cheek, highlighted.",
+      "Wrong version: wound-up wide hook in red, then corrected short hook in green.",
+      "Figure resets to stance; caption 'cover distance with 1-2, pivot for 3'."
+    ],
+    "sources": [
+      {"title": "Boxing 101: 3-Punch Combos", "publisher": "FightCamp", "url": "https://blog.joinfightcamp.com/training/boxing-101-3-punch-combos/"},
+      {"title": "7 Basic Boxing Combinations", "publisher": "ExpertBoxing", "url": "https://expertboxing.com/7-basic-boxing-combinations"},
+      {"title": "Boxing Combos Every Beginner Should Learn First", "publisher": "Evolve MMA", "url": "https://evolve-mma.com/blog/boxing-combos-every-beginner-should-learn-first/"},
+      {"title": "Boxing Coaching Handbook Part 1 (lead hand hook, p. 77)", "publisher": "England Boxing", "url": "https://www.englandboxing.org/wp-content/uploads/2022/03/EB_Boxing-Coaching-Handbook-Part-1_v8-002.pdf"},
+      {"title": "How to Shadowbox: 5 Easy Steps for Beginner Boxers", "publisher": "FightCamp", "url": "https://blog.joinfightcamp.com/training/how-to-shadowbox-5-easy-steps-for-beginner-boxers"}
+    ]
+  },
+  {
+    "id": "slip-and-counter",
+    "name": "Slip and counter (slip the jab, return a cross)",
+    "category": "CM",
+    "aka": ["slip and counter", "outside slip", "slip the jab", "slip right, cross", "counter right"],
+    "level": "beginner",
+    "tagline": "Move your head off the line, then punch back.",
+    "summary": "A slip is a small turn of the body that moves your head just off the line of a straight punch, so it misses. The outside slip against the jab loads your back leg, so a cross comes back naturally. Learning it teaches you that defence and attack are one movement.",
+    "whatItIs": "Against an orthodox opponent's jab, you turn slightly to your right and bend your knees, shifting weight onto your back leg. The jab passes by your left ear. You're now coiled like you would be just before a cross, so you unwind straight into one. Alone, you practise the movement and timing against a rope line, a mirror or an imagined jab; you don't need anyone to punch at you.",
+    "analogy": "It's like stepping out of the way of a door someone swings open: you move just enough that it misses you, and you're already in position to walk through.",
+    "howToDoIt": [
+      "Start in your stance, guard up, eyes looking forward (at an imaginary opponent's chest and shoulders, not the floor).",
+      "Picture the jab coming at your face. Bend both knees a little and turn your shoulders and hips slightly to the right, so your head moves a few inches right, just outside the punch.",
+      "Your weight shifts onto your right (back) leg. Keep both hands up; your right glove stays by your chin.",
+      "Move only a few inches: enough to make the punch miss, not a big lean. Your head should stay inside the width of your feet.",
+      "Unwind straight away: push off the right foot, turn the heel out and throw the cross over the imaginary jab.",
+      "Return the cross to your chin and reset to your normal stance and height.",
+      "Breathe out on the slip and on the punch."
+    ],
+    "southpaw": "Against a southpaw's right jab, you slip to your left (outside it), loading your left back leg, and counter with your left cross.",
+    "feelsLike": "A small coil, not a dodge: your knees bend, your back thigh takes the weight and you feel ready to spring. The counter feels like the slip 'releasing'. Your eyes stay level and forward the whole time.",
+    "commonMistakes": [
+      {
+        "mistake": "Bending at the waist (bowing sideways or forward).",
+        "why": "You lose balance, can't see, can't punch back and put your head where uppercuts and knees go.",
+        "fix": "Bend the knees, not the back. Imagine a book balanced on your head that must not slide off."
+      },
+      {
+        "mistake": "Slipping too far (big lean).",
+        "why": "You end up off balance and too far away to counter.",
+        "fix": "Keep your head inside your feet. Only a few inches is needed."
+      },
+      {
+        "mistake": "Moving only the head ('head wobble').",
+        "why": "It strains the neck, and only the head moves while the body stays in the line of fire.",
+        "fix": "Turn the shoulders and hips with the head, so your whole upper body moves as one."
+      },
+      {
+        "mistake": "Dropping the hands or looking away while slipping.",
+        "why": "You can't see the next punch and your face is open.",
+        "fix": "Hands stay up at your chin; eyes stay forward."
+      },
+      {
+        "mistake": "Slipping and then doing nothing.",
+        "why": "The opponent just resets and throws again.",
+        "fix": "Every slip ends in a counter or a step. Practise them as one move: 'slip-cross'."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Rope line slip-cross",
+        "description": "Tie a light rope or string tight across the room at about chin height. Stand with the rope next to your left cheek. Slip right so your head moves away from the rope line, throw a cross, reset. Then walk along the rope doing the same.",
+        "repsOrTime": "3 x 1 min, 1 min rest",
+        "notes": "The rope shows the line of the punch. Bend your knees, don't drop too low."
+      },
+      {
+        "name": "Mirror line check",
+        "description": "Put a strip of tape vertically down the middle of a mirror. Stand so the tape lines up with your nose. Slip so your head moves just off the line, throw the cross, come back to the line.",
+        "repsOrTime": "3 x 10 slow reps",
+        "notes": "Checks that you move a few inches, not a big lean, and that your head stays level."
+      },
+      {
+        "name": "Call-out shadow slips",
+        "description": "Shadowbox, and every few seconds imagine (or use a timer app that beeps) a jab coming: slip right and return a cross, then keep moving.",
+        "repsOrTime": "2 x 2 min, 1 min rest",
+        "notes": "Keep it smooth and relaxed; speed comes later."
+      }
+    ],
+    "safetyNotes": {
+      "solo": "caution",
+      "text": "The movement is safe to practise alone at slow-to-medium speed. Reacting to real punches needs a coach or trained partner with gloves and controlled, light shots; never have untrained friends throw at your head. Coaches teach the outside slip before the inside slip, which is harder.",
+      "stopIf": ["neck pain or stiffness", "dizziness or feeling light-headed", "lower-back pain from bending", "knee pain when you bend"]
+    },
+    "equipment": ["none", "rope or string (optional)", "mirror (optional)"],
+    "related": ["jab", "cross", "guard", "stance", "one-two", "shadowboxing"],
+    "searchKeywords": ["slip", "slipping", "slip the jab", "slip and counter", "dodge punch", "head movement", "counter punch", "slip rope", "how to avoid a jab", "slipe", "counter cross", "outside slip", "defence and counter", "defense"],
+    "quiz": [
+      {
+        "q": "In an orthodox stance, which way do you slip an orthodox opponent's jab in this entry?",
+        "choices": ["To your right, outside the jab", "Straight back", "Down to the floor", "Forward into it"],
+        "answer": 0,
+        "explain": "The outside slip moves your head a few inches right, loading your back leg for a cross."
+      },
+      {
+        "q": "What should bend when you slip?",
+        "choices": ["Your waist", "Only your neck", "Your knees, with the shoulders and hips turning", "Your elbows"],
+        "answer": 2,
+        "explain": "Bend your knees and turn your upper body as one. Bending at the waist or moving only the neck costs balance and strains your body."
+      },
+      {
+        "q": "Why does a cross follow the outside slip so naturally?",
+        "choices": ["Because your weight is already on your back leg and your body is turned, ready to unwind", "Because it is the only punch allowed", "Because your left hand is down", "It doesn't"],
+        "answer": 0,
+        "explain": "The slip coils you like the start of a cross; the counter just releases it."
+      }
+    ],
+    "storyboard": [
+      "A ghost opponent throws a slow jab toward the figure's face; a dotted line marks the punch path.",
+      "The figure bends the knees and turns slightly right; the head slides a few inches off the dotted line.",
+      "Close-up: weight arrow moves onto the back leg; label 'coiled'.",
+      "The figure unwinds into a cross over the ghost's jab.",
+      "Wrong versions flash in red: bending at the waist, big lean, dropped hands.",
+      "Home setup: a string across a room at chin height and a taped mirror, figure practising."
+    ],
+    "sources": [
+      {"title": "How to Slip Punches", "publisher": "ExpertBoxing", "url": "https://expertboxing.com/how-to-slip-punches"},
+      {"title": "Boxing Tips for Slipping", "publisher": "ExpertBoxing", "url": "https://expertboxing.com/boxing-tips-for-slipping"},
+      {"title": "Boxing Defense 101: Don't Get Hit", "publisher": "FightCamp", "url": "https://blog.joinfightcamp.com/training/boxing-defense-101-dont-get-hit/"},
+      {"title": "Boxing Movement and Footwork Training: Slip Rope Drill", "publisher": "FightCamp", "url": "https://blog.joinfightcamp.com/training/boxing-movement-and-footwork-training-slip-rope-drill/"},
+      {"title": "3 Boxing Slip Cord Drills You Should Try", "publisher": "Evolve MMA", "url": "https://evolve-mma.com/blog/3-boxing-slip-cord-drills-you-should-try"},
+      {"title": "Boxing Coaching Handbook Part 1 (slipping and counters, pp. 85-89)", "publisher": "England Boxing", "url": "https://www.englandboxing.org/wp-content/uploads/2022/03/EB_Boxing-Coaching-Handbook-Part-1_v8-002.pdf"},
+      {"title": "Slipping", "publisher": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Slipping"},
+      {"title": "Slipping Inside the Jab with an Inside Cross (Teddy Atlas)", "publisher": "Dynamic Striking", "url": "https://dynamicstriking.com/blogs/news/slipping-inside-the-jab-with-an-inside-cross-with-teddy-atlas"}
+    ],
+    "notes": "Coaches differ on which slip to pair with the cross: ExpertBoxing, FightCamp and England Boxing start beginners with the outside slip (to the right); Teddy Atlas teaches slipping inside (to the left) and throwing the cross under the jab. England Boxing says the inside slip is not for beginners, so this entry uses the outside slip and could mention the inside version as a later option."
+  },
+  {
+    "id": "shadowboxing",
+    "name": "Shadowboxing",
+    "category": "DR",
+    "aka": ["shadow boxing", "shadow work", "boxing the air"],
+    "level": "beginner",
+    "tagline": "Box an imaginary opponent to groove technique, footwork and fitness.",
+    "summary": "Shadowboxing means moving and throwing punches at the air as if an opponent were in front of you. It's the main way to practise boxing alone: it builds technique, footwork, rhythm and fitness with no equipment. Done with focus, it's where most of your skill will be built at home.",
+    "whatItIs": "You box in timed rounds against an imagined opponent, putting together everything you know: stance, guard, footwork, punches, slips. Each round should have one goal (for example 'only jabs and footwork' or 'every combination ends with a step out'). It's practice, not a show: slow, correct reps beat fast, sloppy ones.",
+    "analogy": "It's like a musician practising scales alone: no audience, no band, just getting each note clean so it's automatic when it counts.",
+    "howToDoIt": [
+      "Clear a space of about 2 x 2 m with a non-slip floor. Set a round timer (an app works).",
+      "Pick one goal for the round, such as 'jab and move', 'clean 1-2s' or 'hands up the whole time'.",
+      "Start in stance, guard up. Move with small step-and-drag steps; keep your feet roughly shoulder-width apart and never cross them.",
+      "Throw single punches and short combinations (2-3 punches) at an imagined opponent's chin height. Picture where they are and what they do.",
+      "After every combination, do something: step out, step to the side, pivot or slip. Don't stand still admiring your punch.",
+      "Bring each hand straight back to your face. Breathe out on every punch.",
+      "Don't snap your elbows to fully locked on straight punches; stop just short.",
+      "Keep the pace at a level where your form stays clean. If form breaks down, slow down."
+    ],
+    "southpaw": "Stand right foot forward; your jab is the right hand, your cross the left, and lateral movement is usually practised toward your right (away from an orthodox opponent's power hand).",
+    "feelsLike": "Relaxed shoulders, light feet, steady breathing. You should feel warm and working, not wrecked. Punches feel snappy and return quickly; you feel in control of your balance at all times.",
+    "commonMistakes": [
+      {
+        "mistake": "Standing still with flat feet.",
+        "why": "Boxing is punching and moving together; static shadowboxing trains a habit that gets you hit.",
+        "fix": "Rule: every combination is followed by a step, pivot or slip."
+      },
+      {
+        "mistake": "Hands dropping as you get tired.",
+        "why": "You're training the exact habit you want to avoid.",
+        "fix": "Slow down and theme a round 'hands up': touch your chin with each glove after every punch."
+      },
+      {
+        "mistake": "Throwing everything at full speed and full power.",
+        "why": "Form breaks down, you tire fast and you risk the elbows and shoulders.",
+        "fix": "Work at around 60-70 percent effort for technique rounds; save one faster round for the end."
+      },
+      {
+        "mistake": "Snapping the arm to a locked elbow into the air.",
+        "why": "With no target to stop the punch, the elbow can hyperextend; repeated, it irritates the joint.",
+        "fix": "Reach with the fist, not the elbow; stop a hair short of fully straight."
+      },
+      {
+        "mistake": "No goal, just going through the motions.",
+        "why": "Unfocused reps don't improve anything.",
+        "fix": "Say the round's single goal out loud before the timer starts."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Themed beginner rounds",
+        "description": "Round 1: jab and footwork only. Round 2: 1-2 and step out. Round 3: free shadowboxing using everything you know.",
+        "repsOrTime": "3 x 2 min, 1 min rest",
+        "notes": "Build to 3 x 3 min with 1 min rest over a few weeks; that is the standard senior round format."
+      },
+      {
+        "name": "Feet-then-hands numbers",
+        "description": "Call out two numbers, e.g. '3-2': take three steps, then throw two punches. Change numbers each time.",
+        "repsOrTime": "3 x 1 min, 30 s rest",
+        "notes": "Based on England Boxing's home shadow boxing drills. Joins footwork and punching."
+      },
+      {
+        "name": "Mirror and tape check",
+        "description": "Shadowbox in front of a mirror with a tape line on the floor. Watch for hands dropping, feet crossing and the head leaning past the front knee.",
+        "repsOrTime": "2 x 2 min, 1 min rest",
+        "notes": "Use the mirror for checks, then turn away from it so you learn to feel correct form too."
+      }
+    ],
+    "safetyNotes": {
+      "solo": "yes",
+      "text": "One of the safest boxing activities to do alone. Use a clear, non-slip space, warm up first, and don't snap elbows locked. Don't shadowbox holding dumbbells: the extra weight on a fast, straightening arm loads the elbow and shoulder joints.",
+      "stopIf": ["sharp pain or a pop in the elbow or shoulder", "chest pain or unusual breathlessness", "dizziness or feeling faint", "ankle or knee pain when moving"]
+    },
+    "equipment": ["none", "round timer or phone", "mirror (optional)", "tape for floor lines (optional)"],
+    "related": ["stance", "guard", "step-and-drag", "one-two", "one-two-three", "slip-and-counter", "solo-footwork-drills", "warm-up-and-care"],
+    "searchKeywords": ["shadowboxing", "shadow boxing", "shadow box", "shadowbox", "boxing alone", "boxing at home", "punching the air", "practice without bag", "boxing without equipment", "shadoboxing", "shaddow boxing", "solo boxing workout"],
+    "quiz": [
+      {
+        "q": "What should you do after every combination in shadowboxing?",
+        "choices": ["Stand still and check the punch", "Step, pivot or slip", "Drop your hands to rest", "Jump"],
+        "answer": 1,
+        "explain": "Always follow punches with movement, so you don't train a habit of standing still in front of an opponent."
+      },
+      {
+        "q": "A good beginner shadowboxing session might be...",
+        "choices": ["One 20-minute round at full speed", "3 x 2 min rounds with 1 min rest, each with a goal", "30 seconds of punching", "Rounds holding dumbbells"],
+        "answer": 1,
+        "explain": "Short timed rounds, each with one goal, keep form clean. Build to 3 x 3 min."
+      },
+      {
+        "q": "Why avoid snapping your elbow fully straight in the air?",
+        "choices": ["It looks bad", "Nothing stops the arm, so the elbow can hyperextend", "It makes you too fast", "It is against the rules"],
+        "answer": 1,
+        "explain": "When there's no target, the joint takes the stop. Reach with the fist and stop just short."
+      }
+    ],
+    "storyboard": [
+      "An empty room with a taped square; a timer shows 2:00.",
+      "A translucent 'shadow opponent' appears; the figure jabs and steps around it.",
+      "A goal card flips up: 'Round 2: 1-2 and step out'; the figure does it.",
+      "Mirror shot: hands drop, a red highlight; the figure corrects, green tick.",
+      "Elbow close-up: locked-out arm in red, slightly short in green.",
+      "Rest minute: figure breathing, timer counting; caption 'build to 3 x 3 min'."
+    ],
+    "sources": [
+      {"title": "Guide to Shadow Boxing", "publisher": "ExpertBoxing", "url": "https://expertboxing.com/guide-to-shadow-boxing"},
+      {"title": "Boxing Coaching Handbook Part 1 (shadow boxing, pp. 94-95)", "publisher": "England Boxing", "url": "https://www.englandboxing.org/wp-content/uploads/2022/03/EB_Boxing-Coaching-Handbook-Part-1_v8-002.pdf"},
+      {"title": "England Boxing shadow boxing drills - week three", "publisher": "England Boxing", "url": "https://www.englandboxing.org/news_articles/england-boxing-shadow-boxing-drills-week-three/"},
+      {"title": "How to Shadow Box Like a Champ (tips from coach Aaron Sloan)", "publisher": "The Art of Manliness", "url": "https://www.artofmanliness.com/strength/fitness/how-to-shadow-box-like-a-champ/"},
+      {"title": "How to Shadowbox: 5 Easy Steps for Beginner Boxers", "publisher": "FightCamp", "url": "https://blog.joinfightcamp.com/training/how-to-shadowbox-5-easy-steps-for-beginner-boxers"},
+      {"title": "How to Throw a Straight Punch", "publisher": "ExpertBoxing", "url": "https://expertboxing.com/how-to-throw-a-straight-punch"},
+      {"title": "Hyperextended Elbow", "publisher": "Healthline (medically reviewed)", "url": "https://www.healthline.com/health/hyperextended-elbow"},
+      {"title": "How to Do Shadowboxing: The Essentials", "publisher": "Boxing News", "url": "https://boxingnewsonline.net/features/how-to-do-shadowboxing-the-essentials/"}
+    ],
+    "notes": "Sources differ on the mirror: England Boxing and ExpertBoxing recommend it; coach Aaron Sloan (Art of Manliness) says use it only early on and learn to feel the punch. Round lengths: England Boxing uses 3 x 3 min (senior) and 3 x 1.5 min (schoolboy) with ~1 min rest; its home drills used 1 min / 30 s. The dumbbell advice combines ExpertBoxing (no weights or gloves when shadowboxing) with the elbow-hyperextension sources; no dedicated study on shadowboxing with weights was found."
+  },
+  {
+    "id": "solo-footwork-drills",
+    "name": "Solo footwork drills (line, box, cone/tape drills)",
+    "category": "DR",
+    "aka": ["footwork drills", "line drill", "box drill", "tape drills", "cone drills", "ladder drills"],
+    "level": "beginner",
+    "tagline": "Tape lines on the floor teach your feet to stay in stance.",
+    "summary": "These drills use a line, a square or a few markers on the floor to practise moving in your boxing stance: forward, back, sideways and around. Good footwork keeps you balanced, in range to punch and out of range to get hit. All you need is some tape and a small space.",
+    "whatItIs": "Short, timed drills where you step and drag along marked lines and shapes. The core rule: the foot closest to where you're going moves first, the other foot follows the same distance, and your feet never cross or come together. The tape lets you see whether your stance stays the same width.",
+    "analogy": "Think of your feet as the two wheels of a bicycle frame: they move together and the distance between them never changes, whichever way you ride.",
+    "howToDoIt": [
+      "Put a strip of tape about 2-3 m long on the floor. Stand in stance with the line running between your feet, front toes and back heel roughly on it.",
+      "Forward: push off the ball of the back foot, step the front foot a short distance (about half a foot length), then slide the back foot up the same distance.",
+      "Backward: push off the front foot, step the back foot back first, then slide the front foot back the same distance.",
+      "Left: step the left (front) foot left first, then the right foot follows. Right: step the right (back) foot right first, then the left follows.",
+      "Keep steps short and smooth, gliding just above the floor with minimal bouncing. Knees stay soft and your head stays at the same height.",
+      "Keep your guard up the whole time; your hands don't drop just because you are working your feet.",
+      "After each step, check: same stance width, feet not crossed, weight balanced over both feet."
+    ],
+    "southpaw": "With the right foot forward, the rule stays the same (closest foot moves first): forward and right lead with the right foot; back and left lead with the left foot.",
+    "feelsLike": "Light and springy on the balls of your feet, thighs gently working. You feel like you could stop and throw a punch at any moment. If you feel your feet scraping together or your body tipping, the step was too big.",
+    "commonMistakes": [
+      {
+        "mistake": "Crossing the feet or bringing them together.",
+        "why": "You lose your base and can be knocked or pushed over easily.",
+        "fix": "Use the rule 'closest foot moves first' and check the stance width against the tape after each step."
+      },
+      {
+        "mistake": "Taking big steps.",
+        "why": "Big steps leave you off balance mid-step and slow to punch or move again.",
+        "fix": "Keep each step about half a foot length. Many small steps beat one big one."
+      },
+      {
+        "mistake": "Bouncing high or bobbing up and down.",
+        "why": "Wastes energy and makes your head an easy, predictable target.",
+        "fix": "Glide just above the floor. Imagine a low ceiling just above your head."
+      },
+      {
+        "mistake": "Rocking back off the front heel when moving back.",
+        "why": "Your weight tips backward, so you can't stop or punch back.",
+        "fix": "Push off the front foot's ball and let the back foot step first; keep weight centred."
+      },
+      {
+        "mistake": "Hands dropping while focusing on the feet.",
+        "why": "It builds a bad habit that carries into boxing.",
+        "fix": "Keep the guard up and touch your chin with your gloves every few steps as a check."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Line drill",
+        "description": "On a single tape line: 4 steps forward, 4 steps back; then side to side along a cross line. Then add a jab on every forward step.",
+        "repsOrTime": "3 x 1 min, 30 s rest",
+        "notes": "Watch that your stance width stays the same at the end of each step."
+      },
+      {
+        "name": "Box drill",
+        "description": "Tape a square about 1 x 1 m. Move around it in stance: forward along one side, step right along the next, back along the next, step left along the last. Then reverse direction.",
+        "repsOrTime": "3 x 1 min each direction, 30 s rest",
+        "notes": "Always face the same way (toward your 'opponent'); never turn your back or cross your feet."
+      },
+      {
+        "name": "Letter shapes",
+        "description": "Trace letters with your footwork (V, N, Z, W) on the floor, throwing 1-2 punches every time you change direction.",
+        "repsOrTime": "3 x 1 min, 30 s rest",
+        "notes": "Based on England Boxing's home shadow boxing drills. Combines direction changes with punching."
+      }
+    ],
+    "safetyNotes": {
+      "solo": "yes",
+      "text": "Safe alone on a dry, non-slip surface with nothing to trip over; avoid socks on smooth floors and wet grass. Start with 1-minute rounds; footwork works your calves and ankles more than it looks, so build up over a few weeks.",
+      "stopIf": ["sharp ankle or Achilles pain", "knee pain on direction changes", "calf cramping that doesn't ease with rest", "dizziness"]
+    },
+    "equipment": ["floor tape or chalk", "cones or markers (optional)", "agility ladder (optional)"],
+    "related": ["stance", "step-and-drag", "pivot", "in-and-out", "shadowboxing", "jump-rope", "safe-training-space"],
+    "searchKeywords": ["footwork", "footwork drills", "foot work", "boxing footwork at home", "box drill", "line drill", "tape drill", "cone drill", "ladder drill", "how to move in boxing", "moving feet boxing", "footwrok", "step drag drill", "agility boxing"],
+    "quiz": [
+      {
+        "q": "Orthodox stance, moving to the right: which foot moves first?",
+        "choices": ["Left foot", "Right foot", "Both at once with a jump", "Doesn't matter"],
+        "answer": 1,
+        "explain": "The foot closest to the direction you're going moves first. Moving right, that's the right foot."
+      },
+      {
+        "q": "What should never happen to your feet during footwork drills?",
+        "choices": ["Moving on the balls of the feet", "Small steps", "Crossing or coming together", "Staying shoulder-width apart"],
+        "answer": 2,
+        "explain": "Crossed or closed feet kill your balance. Keep the same stance width."
+      },
+      {
+        "q": "Why use tape on the floor?",
+        "choices": ["To see if your stance width and direction stay consistent", "To make the floor less slippery", "It's required by the rules", "To mark where to punch"],
+        "answer": 0,
+        "explain": "The line gives you instant feedback on stance width, crossing feet and direction."
+      }
+    ],
+    "storyboard": [
+      "Top-down view: tape line on a floor, two footprints in stance on it.",
+      "Forward step: front footprint moves, back follows; a ruler shows the gap stays the same.",
+      "Side steps: arrows show 'closest foot first' for left and right.",
+      "Box drill: footprints trace a taped square while the figure keeps facing forward.",
+      "Mistake replay: crossed feet, figure wobbles; corrected version glides.",
+      "Letter Z traced on the floor with a punch burst at each corner."
+    ],
+    "sources": [
+      {"title": "Boxing Coaching Handbook Part 1 (stance, guard and footwork, p. 68; push away and side step, pp. 86-87; tape lines, p. 94)", "publisher": "England Boxing", "url": "https://www.englandboxing.org/wp-content/uploads/2022/03/EB_Boxing-Coaching-Handbook-Part-1_v8-002.pdf"},
+      {"title": "England Boxing shadow boxing drills - week three", "publisher": "England Boxing", "url": "https://www.englandboxing.org/news_articles/england-boxing-shadow-boxing-drills-week-three/"},
+      {"title": "Darren Barker: Basic Boxing Skills", "publisher": "Boxing News", "url": "https://boxingnewsonline.net/features/darren-barker-basic-boxing-skills"},
+      {"title": "Basic Boxing Footwork Drills", "publisher": "ExpertBoxing", "url": "https://expertboxing.com/basic-boxing-footwork-drills"},
+      {"title": "Fundamentals of Footwork", "publisher": "Title Boxing", "url": "https://www.titleboxing.com/blogs/news/fundamentals-of-footwork"},
+      {"title": "Boxing Footwork Drills for Beginners (agility ladder / tape pattern)", "publisher": "FightCamp", "url": "https://blog.joinfightcamp.com/training/boxing-footwork-drills-for-beginners/"},
+      {"title": "10 Boxing Footwork Drills for Beginners", "publisher": "Evolve MMA", "url": "https://evolve-mma.com/blog/10-boxing-footwork-drills-for-beginners"}
+    ],
+    "notes": "Step size: ExpertBoxing suggests very small steps (2-3 inches); this entry says about half a foot length as a simple beginner cue. Several general 'footwork' lists (Evolve, FightCamp) are mostly agility/conditioning drills rather than in-stance boxing footwork; FightCamp's stance description also appeared to flip orthodox/southpaw, so it was used only for the tape/ladder setup idea. The 'box drill' square size is a reasonable choice, not taken from a specific source."
+  }
+]
