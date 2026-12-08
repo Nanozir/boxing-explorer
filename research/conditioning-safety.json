@@ -1,0 +1,980 @@
+[
+  {
+    "id": "jump-rope",
+    "name": "Skipping / jump rope",
+    "category": "CD",
+    "aka": [
+      "skipping",
+      "rope skipping",
+      "skipping rope",
+      "boxer skip"
+    ],
+    "level": "beginner",
+    "tagline": "Small, light jumps that build rhythm, footwork and stamina.",
+    "summary": "Jump rope is the classic boxing warm-up and conditioning tool. It trains you to stay light on the balls of your feet, keep a rhythm and breathe under effort. It also loads your calves and Achilles tendons a lot, so beginners must build up slowly.",
+    "whatItIs": "You turn a rope over your head and under your feet in a steady rhythm, jumping just high enough for it to pass. Boxers use it to warm up, to build stamina in rounds (for example 3 minutes on, 1 minute off, like a real bout) and to practise staying springy and balanced. You start with the basic two-foot bounce and only later add the boxer skip (a light shift of weight from foot to foot).",
+    "analogy": "Think of the rope like a metronome for your feet: it ticks, you answer with a tiny bounce, and you never jump higher than the beat needs.",
+    "howToDoIt": [
+      "Size the rope: stand on the middle with one or both feet and pull the handles up. The ends of the handles should reach about your armpits.",
+      "Stand tall, knees soft, elbows close to your sides and hands just in front of your hips.",
+      "Turn the rope with your wrists and forearms, not big circles from the shoulders. Keep your shoulders loose.",
+      "Jump only about 2-3 cm (around an inch) off the floor, landing softly on the balls of your feet with knees slightly bent.",
+      "Find a steady rhythm: one small bounce per turn. If you trip, stop, reset and start again calmly.",
+      "Breathe steadily; try to keep breathing through your nose at an easy pace.",
+      "Work in short rounds with rest (see drills), not one long session. Stop each session while your form is still clean."
+    ],
+    "southpaw": "Nothing really flips; if you do the boxer skip, simply start the foot-to-foot shift on whichever foot feels natural and practise both.",
+    "feelsLike": "Quick, quiet and springy, like your ankles are small springs. Your calves will burn and your breathing rises, but your shoulders should feel relaxed and landings should be almost silent.",
+    "commonMistakes": [
+      {
+        "mistake": "Jumping too high",
+        "why": "It wastes energy, tires you fast and makes each landing hit your shins and Achilles harder.",
+        "fix": "Jump just enough to clear the rope: 'skim, don't hop'."
+      },
+      {
+        "mistake": "Turning the rope with the whole arm",
+        "why": "Elbows flare, the rope's arc shrinks and you trip more; shoulders tire quickly.",
+        "fix": "Elbows glued near your ribs, turn with the wrists."
+      },
+      {
+        "mistake": "Landing flat-footed or on the heels",
+        "why": "Hard heel landings send impact up the legs and make rhythm clumsy.",
+        "fix": "Land on the balls of your feet with soft knees. Coaches differ on heels: some (Title Boxing) keep heels off the floor; ACE says it is fine to let the heels settle lightly after landing on the forefoot. For beginners, a light heel kiss is OK as long as you land forefoot first."
+      },
+      {
+        "mistake": "Doing too much, too soon",
+        "why": "Sudden increases in high-impact work are a classic cause of shin splints and Achilles pain.",
+        "fix": "Start with a few minutes total and add only a little each week (Mayo Clinic suggests roughly 10% more impact activity per week)."
+      },
+      {
+        "mistake": "Skipping on concrete in worn-out shoes",
+        "why": "Hard surfaces and worn shoes raise the load on shins and tendons.",
+        "fix": "Use a wooden floor, rubber gym mat or sports floor, and cushioned trainers."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Beginner intervals",
+        "description": "Basic two-foot bounce for the work time, then walk around and breathe for the rest time.",
+        "repsOrTime": "6-8 x 30 s on / 30 s off",
+        "notes": "Weeks 1-2. Two to three sessions a week with a day off in between. If you trip a lot, practise the rhythm without the rope first."
+      },
+      {
+        "name": "Jump rope ladder (ACE)",
+        "description": "Jump 30 s, rest 15 s, then add 15 s each set up to 2 minutes; rest 30 s and step back down the ladder.",
+        "repsOrTime": "30 s - 45 s - 60 s - 75 s - 90 s - 105 s - 120 s, then back down",
+        "notes": "Weeks 3-6, only if your calves and Achilles feel fine the day after earlier sessions."
+      },
+      {
+        "name": "Boxing rounds",
+        "description": "Skip in rounds like a bout, mixing the basic bounce with a few seconds of light boxer skip.",
+        "repsOrTime": "Start 3 x 1 min / 1 min rest; build towards 3 x 3 min / 1 min rest",
+        "notes": "The 3 min on / 1 min off format matches elite amateur rounds. Take weeks, not days, to get there."
+      }
+    ],
+    "safetyNotes": {
+      "solo": "yes",
+      "text": "Fine to do alone. The main risk is overuse of the calves, shins and Achilles: keep sessions short at first, use a forgiving surface and cushioned shoes, and take a rest day between early sessions.",
+      "stopIf": [
+        "sharp or sudden pain at the back of the heel or lower leg (possible Achilles tear, get medical help right away)",
+        "shin pain that stays after you stop or gets worse session to session (possible stress reaction)",
+        "heel or Achilles pain and stiffness first thing in the morning that does not settle within a few days",
+        "dizziness or chest pain"
+      ]
+    },
+    "equipment": [
+      "jump rope",
+      "cushioned trainers",
+      "rubber mat or wooden floor (recommended)"
+    ],
+    "related": [
+      "warm-up-and-care",
+      "bodyweight-circuit",
+      "solo-footwork-drills",
+      "safe-training-space",
+      "stance"
+    ],
+    "searchKeywords": [
+      "jump rope",
+      "skipping",
+      "skipping rope",
+      "jumprope",
+      "jump roap",
+      "skiping",
+      "boxer skip",
+      "how to jump rope",
+      "rope length",
+      "calf pain from skipping",
+      "shin splints jump rope",
+      "cardio for boxing"
+    ],
+    "quiz": [
+      {
+        "q": "How high should you jump when skipping?",
+        "choices": [
+          "As high as you can",
+          "Just enough for the rope to pass, about 2-3 cm",
+          "Knees to chest every jump",
+          "It does not matter"
+        ],
+        "answer": 1,
+        "explain": "Small jumps save energy and reduce impact on your shins and Achilles."
+      },
+      {
+        "q": "What mostly turns the rope?",
+        "choices": [
+          "Big shoulder circles",
+          "Your hips",
+          "Your wrists and forearms, elbows close to your sides",
+          "Your neck"
+        ],
+        "answer": 2,
+        "explain": "Wrist turning keeps the arc wide and your shoulders relaxed."
+      },
+      {
+        "q": "You feel a sudden sharp pain at the back of your heel. What do you do?",
+        "choices": [
+          "Push through the round",
+          "Stretch it and keep going",
+          "Stop and get medical help promptly",
+          "Switch to one foot"
+        ],
+        "answer": 2,
+        "explain": "Sudden severe pain at the back of the heel can mean an Achilles tear and needs medical help right away."
+      }
+    ],
+    "storyboard": [
+      "A figure stands on the rope's middle; handles rise to the armpits. Caption: 'Size it first.'",
+      "Side view: elbows tucked, wrists draw small circles, rope sweeps round.",
+      "Close-up of feet: tiny 2-3 cm hops landing on the balls of the feet; a metronome ticks in time.",
+      "Contrast: a big high jump with a red impact flash at the shin and heel, then the small jump with a calm green glow.",
+      "Timer graphic: 30 s on / 30 s off growing over weeks into 3 min / 1 min rounds.",
+      "Floor options appear: wood and rubber mat ticked, bare concrete crossed out."
+    ],
+    "sources": [
+      {
+        "title": "Boxing Jump Rope Guide For Beginners",
+        "publisher": "Evolve MMA",
+        "url": "https://evolve-mma.com/blog/boxing-jump-rope-guide-for-beginners/"
+      },
+      {
+        "title": "How To Jump Rope For Boxing",
+        "publisher": "Title Boxing",
+        "url": "https://titleboxing.com/blogs/news/how-to-jump-rope"
+      },
+      {
+        "title": "7 Benefits of Jumping Rope (Pete McCall)",
+        "publisher": "American Council on Exercise (ACE)",
+        "url": "https://www.acefitness.org/education-and-resources/lifestyle/blog/6395/7-benefits-of-jumping-rope/"
+      },
+      {
+        "title": "Why Jumping Rope is the #1 Footwork Drill for Beginner Boxers",
+        "publisher": "ExpertBoxing",
+        "url": "https://expertboxing.com/why-jumping-rope-is-the-1-footwork-drill-for-beginner-boxers"
+      },
+      {
+        "title": "Achilles tendinitis: symptoms and causes",
+        "publisher": "Mayo Clinic",
+        "url": "https://www.mayoclinic.org/diseases-conditions/achilles-tendinitis/symptoms-causes/syc-20369020"
+      },
+      {
+        "title": "Shin splints: symptoms and causes",
+        "publisher": "Mayo Clinic",
+        "url": "https://www.mayoclinic.org/diseases-conditions/shin-splints/symptoms-causes/syc-20354105"
+      },
+      {
+        "title": "Overview of Boxing",
+        "publisher": "GB Boxing",
+        "url": "https://www.gbboxing.org.uk/overview-of-boxing/"
+      }
+    ]
+  },
+  {
+    "id": "bodyweight-circuit",
+    "name": "Boxing bodyweight circuit (rounds format)",
+    "category": "CD",
+    "aka": [
+      "boxing circuit",
+      "rounds workout",
+      "conditioning circuit",
+      "bodyweight conditioning"
+    ],
+    "level": "beginner",
+    "tagline": "Simple bodyweight exercises done in timed rounds like a bout.",
+    "summary": "A bodyweight circuit strings simple exercises (squats, push-ups, lunges, planks) together in timed rounds with short rests, the way a boxing bout has rounds and breaks. It builds the leg, core and upper-body endurance you need to keep your guard up and your feet moving. No equipment needed.",
+    "whatItIs": "You pick 4-6 basic exercises and do each one for a set time, moving straight to the next. That block is one round. You rest, then repeat. Beginners start with short work periods and more rest; boxers eventually train in 3-minute rounds with 1-minute rest, which is the elite amateur bout format. The goal is clean form under fatigue, not collapsing on the floor.",
+    "analogy": "It is like a bus route: the same stops in the same order every round, and the rest is the bus depot where you refuel before the next lap.",
+    "howToDoIt": [
+      "Warm up for 5-10 minutes first (easy skipping, shadowboxing, joint circles).",
+      "Pick 4-5 exercises that hit different areas, for example: bodyweight squats, push-ups (on knees or against a wall if needed), alternating reverse lunges, plank, and marching or light running on the spot.",
+      "Set a timer. Beginners: 30 seconds work, 15-30 seconds rest between exercises.",
+      "Go through every exercise once. That is one round. Rest 1-2 minutes, walking and breathing.",
+      "Do 2-3 rounds in your first sessions. Stop the session when your form starts to break, not when you are exhausted.",
+      "Train 2-3 times a week on non-consecutive days. Add one round, or a few seconds of work, only when the last session felt controlled.",
+      "Over weeks, build towards 3-minute rounds with 1-minute rest, like a real bout."
+    ],
+    "southpaw": "Nothing flips; just alternate the leading leg in lunges so both sides work equally.",
+    "feelsLike": "Your muscles burn and your breathing is hard but controlled, around 6-7 out of 10 effort for beginners. You can still talk in short phrases in the rest. Joints should not hurt; muscles working is fine.",
+    "commonMistakes": [
+      {
+        "mistake": "Sacrificing form for speed or reps",
+        "why": "Technique drops with fatigue, and sloppy reps (sagging hips in push-ups, knees caving in squats) load joints instead of muscles.",
+        "fix": "'Clean reps only': slow down or rest a few seconds rather than letting form break."
+      },
+      {
+        "mistake": "Starting with 3-minute rounds and jump exercises",
+        "why": "Too hard too soon leads to heavy soreness and quitting, and jumping adds impact before your tendons are ready.",
+        "fix": "Start at 30 s on / 15-30 s off with no jumps; add jumps (squat jumps, burpees) after a few weeks."
+      },
+      {
+        "mistake": "Training the same muscles hard every day",
+        "why": "Muscles adapt during rest; no rest means more soreness and injury risk.",
+        "fix": "2-3 sessions a week with a day in between; do light skill work like shadowboxing on other days."
+      },
+      {
+        "mistake": "Holding your breath",
+        "why": "Breath-holding raises blood pressure and makes you tire faster.",
+        "fix": "Breathe out on the effort (pushing up, standing up), in on the way down."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Starter circuit",
+        "description": "Squats, wall or knee push-ups, alternating reverse lunges, plank, marching on the spot. 30 s each, 15-30 s between exercises.",
+        "repsOrTime": "2-3 rounds, 1-2 min rest between rounds",
+        "notes": "Weeks 1-3. Target effort about 6 out of 10."
+      },
+      {
+        "name": "Bout simulation",
+        "description": "Same circuit, but run it continuously for a set round time, cycling through the exercises.",
+        "repsOrTime": "Build from 3 x 2 min / 1 min rest to 3 x 3 min / 1 min rest",
+        "notes": "Weeks 4+. Add one round per session at most, as Nuffield Health suggests for beginners."
+      },
+      {
+        "name": "Shadowboxing sandwich",
+        "description": "Alternate one round of shadowboxing with one round of the circuit, so you practise technique while tired.",
+        "repsOrTime": "4 rounds alternating, 1 min rest",
+        "notes": "Keep punches light and the guard up even when tired; it is technique practice, not a sprint."
+      }
+    ],
+    "safetyNotes": {
+      "solo": "yes",
+      "text": "Safe alone when you use basic exercises, a clear non-slip floor and a timer. Keep jump exercises out until you have trained for a few weeks without joint pain, and rest at least a day between hard sessions.",
+      "stopIf": [
+        "sharp or joint pain (knee, shoulder, wrist, lower back) rather than muscle burn",
+        "chest pain, pressure or a racing, irregular heartbeat",
+        "dizziness, faintness or feeling sick",
+        "pain that is still getting worse 3-4 days after a session"
+      ]
+    },
+    "equipment": [
+      "none",
+      "timer or phone",
+      "mat (optional)"
+    ],
+    "related": [
+      "warm-up-and-care",
+      "jump-rope",
+      "shadowboxing",
+      "safe-training-space"
+    ],
+    "searchKeywords": [
+      "bodyweight circuit",
+      "boxing workout at home",
+      "no equipment workout",
+      "boxing conditioning",
+      "rounds workout",
+      "circut",
+      "home boxing cardio",
+      "push ups squats boxing",
+      "3 minute rounds",
+      "stamina boxing",
+      "how many rounds"
+    ],
+    "quiz": [
+      {
+        "q": "What is a sensible starting work/rest for a beginner circuit?",
+        "choices": [
+          "3 min on, 10 s off",
+          "30 s on, 15-30 s off",
+          "5 min nonstop",
+          "10 s on, 5 min off"
+        ],
+        "answer": 1,
+        "explain": "ACE suggests starting beginners around 30 s work to 15 s rest at moderate effort."
+      },
+      {
+        "q": "How often should a beginner do a hard circuit?",
+        "choices": [
+          "Twice a day",
+          "Every day",
+          "2-3 times a week with rest days between",
+          "Once a month"
+        ],
+        "answer": 2,
+        "explain": "ACSM recommends 2-3 resistance sessions a week for novices; muscles recover between sessions."
+      },
+      {
+        "q": "When should you end the session?",
+        "choices": [
+          "When you collapse",
+          "When form starts to break down",
+          "Only after 10 rounds",
+          "When your playlist ends"
+        ],
+        "answer": 1,
+        "explain": "Technique drops with fatigue; stopping while form is clean keeps training safe and useful."
+      }
+    ],
+    "storyboard": [
+      "A round clock appears with a bell: 'Rounds, like a bout.'",
+      "Quick cuts of five stations: squat, push-up, lunge, plank, march, each with a 30 s timer.",
+      "Rest scene: figure walks and breathes; a fuel gauge refills.",
+      "Side-by-side: clean push-up (straight line) versus sagging hips with a red joint flash.",
+      "Calendar shows rest days between sessions; the timer grows from 30 s to 3-minute rounds over weeks."
+    ],
+    "sources": [
+      {
+        "title": "A Basic High-Intensity Interval Training Routine for Beginning Exercisers (Elizabeth Kovar)",
+        "publisher": "American Council on Exercise (ACE)",
+        "url": "https://www.acefitness.org/resources/pros/expert-articles/5880/a-basic-high-intensity-interval-training-routine-for-beginning-exercisers/"
+      },
+      {
+        "title": "ACSM position stand: Progression models in resistance training for healthy adults (Med Sci Sports Exerc 2009)",
+        "publisher": "American College of Sports Medicine / PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19204579/"
+      },
+      {
+        "title": "Resistance training guidelines: 5 things to know",
+        "publisher": "American College of Sports Medicine",
+        "url": "https://acsm.org/resistance-training-guideline/"
+      },
+      {
+        "title": "Physical activity guidelines for adults aged 19 to 64",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-for-adults-aged-19-to-64/"
+      },
+      {
+        "title": "Strength exercises",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/"
+      },
+      {
+        "title": "Boxing metabolic conditioning workout",
+        "publisher": "Nuffield Health",
+        "url": "https://www.nuffieldhealth.com/articles/fitness/boxing-metabolic-conditioning-workout"
+      },
+      {
+        "title": "Boxing Strength and Conditioning Circuit",
+        "publisher": "Boxing Science",
+        "url": "https://boxingscience.co.uk/boxing-strength-and-conditioning-circuit/"
+      },
+      {
+        "title": "Overview of Boxing",
+        "publisher": "GB Boxing",
+        "url": "https://www.gbboxing.org.uk/overview-of-boxing/"
+      }
+    ]
+  },
+  {
+    "id": "warm-up-and-care",
+    "name": "Warm-up, neck & shoulder care, recovery basics",
+    "category": "CD",
+    "aka": [
+      "warm up",
+      "warming up",
+      "RAMP warm-up",
+      "recovery",
+      "cool down"
+    ],
+    "level": "beginner",
+    "tagline": "Ten minutes of preparation and smart rest keep you training.",
+    "summary": "A good warm-up raises your body temperature and moves every joint you will use, especially shoulders, neck and wrists, which punching loads. Recovery (sleep, rest days, sensible progression) is when you actually get fitter. Knowing normal soreness from injury pain tells you when to keep going and when to stop.",
+    "whatItIs": "Boxing coaches often use the RAMP structure: Raise (get warm and breathing harder), Activate and Mobilise (wake up muscles and move joints through their range) and Potentiate (a few faster, sharper efforts close to what you will train). For home training this takes 8-12 minutes. Afterwards you cool down gently. Between sessions you sleep, eat and rest so your body can adapt.",
+    "analogy": "Your body is like a car on a frosty morning: let the engine warm and the windscreen clear before you drive fast.",
+    "howToDoIt": [
+      "Raise (3-5 min): easy skipping, marching or jogging on the spot, then light shadowboxing at half speed.",
+      "Neck (about 1 min): slowly tuck the chin straight back (chin retraction), then gently turn the head left and right and tilt ear towards shoulder. Small, slow, pain-free movements; no fast neck circles.",
+      "Shoulders (1-2 min): arm circles forwards and backwards, small then big; arm swings across the chest; if you own a resistance band, 10-15 band pull-aparts for the back of the shoulders.",
+      "Wrists and hands (1 min): wrist circles both ways, open and close the fists, gently flex and extend the wrists.",
+      "Legs and hips (1-2 min): bodyweight squats, lunges with a twist, ankle circles and calf raises.",
+      "Potentiate (1-2 min): a few short bursts of faster shadowboxing or quick light skipping, then start the session.",
+      "Cool down (3-5 min): easy walking or shadowboxing at low pace, then gentle stretches held about 20-30 seconds if you like.",
+      "Recover: aim for 7-9 hours of sleep, take at least 1-2 rest days a week, and increase training only gradually."
+    ],
+    "southpaw": "Nothing flips; warm up both sides equally.",
+    "feelsLike": "By the end you feel warm, lightly sweaty, loose in the shoulders and neck, and ready to move fast. Neck and shoulder drills should feel like a gentle stretch, never pinching, clicking with pain, or tingling.",
+    "commonMistakes": [
+      {
+        "mistake": "Skipping the warm-up",
+        "why": "Cold muscles and joints move worse; the evidence leans towards warm-ups lowering injury risk.",
+        "fix": "Make the 8-12 minute warm-up part of the session, not optional."
+      },
+      {
+        "mistake": "Long static stretches before training",
+        "why": "Holding a stretch for 60 seconds or more can briefly reduce power; short holds under about 30-45 s show little effect.",
+        "fix": "Warm up with moving (dynamic) drills; save longer holds for after training."
+      },
+      {
+        "mistake": "Fast neck circles or forcing neck stretches",
+        "why": "The neck is sensitive; forcing or whipping it can irritate it, and dizziness is a stop sign.",
+        "fix": "Slow chin tucks, turns and tilts only within a comfortable range."
+      },
+      {
+        "mistake": "Treating all pain the same",
+        "why": "Normal muscle soreness (DOMS) is fine to train lightly through; injury pain is not.",
+        "fix": "Use the rule: DOMS is a dull ache that starts a day later and fades in a few days; sharp pain during a movement, joint pain, or pain that stays or worsens means stop and rest or get it checked."
+      }
+    ],
+    "drills": [
+      {
+        "name": "10-minute RAMP warm-up",
+        "description": "Raise (skip or jog on the spot), Mobilise (neck, shoulders, wrists, hips, ankles), Activate (squats, lunges, calf raises), Potentiate (fast shadowboxing bursts).",
+        "repsOrTime": "8-12 min before every session",
+        "notes": "Boxing Science keeps the easy aerobic part under 15 minutes."
+      },
+      {
+        "name": "Desk-break neck and shoulder reset",
+        "description": "Chin retractions, slow head turns and tilts, shoulder rolls, arm circles.",
+        "repsOrTime": "5 slow reps each, 1-2 times a day",
+        "notes": "Gentle range only. Stop if you feel dizzy."
+      },
+      {
+        "name": "Recovery check-in",
+        "description": "Before each session rate your sleep, soreness (0-10) and any joint pain. If soreness is over 5/10 or a joint hurts, do an easy technique-only day or rest.",
+        "repsOrTime": "1 min before each session",
+        "notes": "Simple log in your phone notes helps you spot patterns."
+      }
+    ],
+    "safetyNotes": {
+      "solo": "yes",
+      "text": "Warm-ups and recovery are safe alone. Keep neck work slow and pain-free, and treat sharp, joint or worsening pain as a reason to stop, not to push.",
+      "stopIf": [
+        "dizziness, tingling, numbness or pain spreading into the arm during neck movements",
+        "sharp pain during a movement (rather than a dull ache)",
+        "joint pain or swelling",
+        "soreness that keeps getting worse after 3-4 days instead of easing"
+      ]
+    },
+    "equipment": [
+      "none",
+      "resistance band (optional)"
+    ],
+    "related": [
+      "jump-rope",
+      "bodyweight-circuit",
+      "shadowboxing",
+      "hand-wraps-and-gloves",
+      "safe-training-space"
+    ],
+    "searchKeywords": [
+      "warm up",
+      "warmup",
+      "warm-up before boxing",
+      "stretching",
+      "neck exercises",
+      "shoulder warm up",
+      "sore muscles",
+      "DOMS",
+      "doms vs injury",
+      "recovery",
+      "rest days",
+      "how much sleep",
+      "cool down",
+      "streching"
+    ],
+    "quiz": [
+      {
+        "q": "What does the R in RAMP stand for?",
+        "choices": [
+          "Rest",
+          "Raise",
+          "Rotate",
+          "Repeat"
+        ],
+        "answer": 1,
+        "explain": "Raise means raising your body temperature, heart rate and breathing first."
+      },
+      {
+        "q": "Normal muscle soreness (DOMS) usually...",
+        "choices": [
+          "Is sharp and starts mid-rep",
+          "Starts a day or two later and fades within a few days",
+          "Only affects joints",
+          "Lasts for weeks"
+        ],
+        "answer": 1,
+        "explain": "DOMS starts 24-48 hours after unfamiliar exercise, peaks around day 1-3 and then eases; pain that stays or worsens suggests injury."
+      },
+      {
+        "q": "Which neck warm-up is best for beginners?",
+        "choices": [
+          "Fast neck circles",
+          "Slow chin tucks, turns and tilts",
+          "Neck bridges on the floor",
+          "Pulling your head down hard"
+        ],
+        "answer": 1,
+        "explain": "Slow, controlled movements in a comfortable range prepare the neck without strain."
+      }
+    ],
+    "storyboard": [
+      "A frosty car warms up; cut to a figure skipping lightly as a temperature gauge rises (Raise).",
+      "Neck chin tuck and gentle turns, with a green 'slow' label; fast circles crossed out.",
+      "Shoulder circles and band pull-aparts, then wrist circles.",
+      "Quick shadowboxing bursts (Potentiate), then the bell rings for training.",
+      "Split screen: dull next-day soreness fading over 3 days versus a sharp red 'stop' flash during a movement.",
+      "Night scene with a moon: '7-9 hours of sleep is when you get fitter.'"
+    ],
+    "sources": [
+      {
+        "title": "The Boxer's Warm-Up",
+        "publisher": "Boxing Science",
+        "url": "https://boxingscience.co.uk/the-boxers-warm-up/"
+      },
+      {
+        "title": "The RAMP System (Ian Jeffreys)",
+        "publisher": "Human Kinetics",
+        "url": "https://us.humankinetics.com/blogs/strength-conditioning-fitness/the-ramp-system"
+      },
+      {
+        "title": "Does warming up prevent injury in sport? The evidence from randomised controlled trials (Fradkin, Gabbe, Cameron 2006)",
+        "publisher": "Journal of Science and Medicine in Sport / PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16679062/"
+      },
+      {
+        "title": "Effect of acute static stretch on maximal muscle performance: a systematic review (Kay & Blazevich 2012)",
+        "publisher": "Medicine & Science in Sports & Exercise / PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/21659901/"
+      },
+      {
+        "title": "Aerobic exercise: How to warm up and cool down",
+        "publisher": "Mayo Clinic",
+        "url": "https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/exercise/art-20048269"
+      },
+      {
+        "title": "Neck exercises and advice",
+        "publisher": "Cambridge University Hospitals NHS Foundation Trust",
+        "url": "https://www.cuh.nhs.uk/patient-information/neck-exercises-and-advice/"
+      },
+      {
+        "title": "What Is Delayed Onset Muscle Soreness?",
+        "publisher": "Cedars-Sinai",
+        "url": "https://www.cedars-sinai.org/stories-and-insights/healthy-living/what-is-delayed-onset-muscle-soreness"
+      },
+      {
+        "title": "Sleep (Every Mind Matters)",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/every-mind-matters/mental-health-issues/sleep/"
+      },
+      {
+        "title": "Physical activity guidelines for adults aged 19 to 64",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/live-well/exercise/exercise-guidelines/physical-activity-guidelines-for-adults-aged-19-to-64/"
+      },
+      {
+        "title": "Shin splints: symptoms and causes",
+        "publisher": "Mayo Clinic",
+        "url": "https://www.mayoclinic.org/diseases-conditions/shin-splints/symptoms-causes/syc-20354105"
+      }
+    ]
+  },
+  {
+    "id": "hand-wraps-and-gloves",
+    "name": "Hand wraps and gloves (when you need them, how to wrap)",
+    "category": "SF",
+    "aka": [
+      "hand wraps",
+      "wraps",
+      "boxing gloves",
+      "bag gloves",
+      "how to wrap hands"
+    ],
+    "level": "beginner",
+    "tagline": "Protect the small bones of your hand before you hit anything.",
+    "summary": "Your hand is made of many small bones and joints that are not built to hit hard things. Wraps hold the joints together and support the wrist; gloves add padding. You need both for any bag or pad work; for shadowboxing (hitting air) you need neither.",
+    "whatItIs": "Hand wraps are long cotton strips (usually about 3-4.5 m) with a thumb loop and Velcro. You wind them around wrist, knuckles and thumb to make a firm, supportive layer under your glove. Gloves are sized in ounces (oz): heavier means more padding, not harder hits. Hitting walls, trees or other hard objects bare-handed is a firm no: it is the classic way to break the bone behind the little finger (boxer's fracture).",
+    "analogy": "Wraps are like tape around a bundle of pencils: they stop the separate pieces from shifting when something presses on them.",
+    "howToDoIt": [
+      "Start with the wrap rolled, Velcro end inside. Spread your fingers and keep your wrist straight. Put your thumb through the loop, with the wrap going over the back of your hand.",
+      "Wrap around your wrist 3 times, flat and smooth, firm but not tight.",
+      "Go from the wrist up across the back of the hand and wrap around the knuckles 3 times.",
+      "Come back down diagonally across the back of the hand to the wrist, making an X on the back of the hand.",
+      "Wrap between the fingers: from the wrist, go up between little and ring finger, back to the wrist; then between ring and middle; then between middle and index, returning to the wrist each time.",
+      "Wrap once around the thumb, back to the wrist, to support it.",
+      "Use the rest to cross over the back of the hand and knuckles once or twice more, then finish around the wrist and close the Velcro.",
+      "Test: make a fist and throw a few light punches. It should feel snug, fingers not tingling, and you should be able to close your fist fully. If not, re-wrap."
+    ],
+    "southpaw": "Nothing flips; wrap both hands the same way (always wrap over the back of the hand from the thumb loop).",
+    "feelsLike": "Your knuckles feel padded and your wrist feels braced, like a firm cuff, yet your fist closes easily. No throbbing, numbness or colour change in the fingers.",
+    "commonMistakes": [
+      {
+        "mistake": "Hitting a bag, wall, tree or anything hard with bare hands",
+        "why": "Punching a hard object with a closed fist is the typical cause of a boxer's fracture (break of the 5th metacarpal, behind the little finger).",
+        "fix": "Never hit anything solid without wraps and gloves; shadowbox instead."
+      },
+      {
+        "mistake": "Wrapping too tight",
+        "why": "Cuts circulation, hands go numb or tingly, and you cannot make a proper fist.",
+        "fix": "Spread fingers while wrapping; re-wrap if fingers tingle or change colour."
+      },
+      {
+        "mistake": "Wrapping too loose or uneven",
+        "why": "Wraps slip and wrinkle, giving little support and causing rubbing.",
+        "fix": "Keep each pass flat and overlapping; check by punching lightly."
+      },
+      {
+        "mistake": "Thinking heavier gloves hit harder",
+        "why": "Ounces mean padding, not power; and very poor-fitting gloves can make the hand less stable on the bag.",
+        "fix": "Pick weight by body size and use (see notes); fit gloves with your wraps on."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Wrap practice",
+        "description": "Wrap and unwrap each hand using the same steps every time until it takes under 2 minutes per hand.",
+        "repsOrTime": "3 x each hand",
+        "notes": "Do it at home before you ever touch a bag. Roll wraps up afterwards, Velcro inside, and let them dry between uses."
+      },
+      {
+        "name": "Fit check",
+        "description": "With wraps on, put on the gloves, make a fist, then do 30 seconds of light shadowboxing. Gloves should be snug around the wraps without squeezing.",
+        "repsOrTime": "1 x 30 s",
+        "notes": "Glove guide (bag work): roughly 12 oz for under ~68 kg, 14 oz around 68-80 kg, 14-16 oz over ~80 kg. Sparring gloves are heavier (usually 16 oz). Brands' charts differ a little; a 12-14 oz glove is a common all-round start."
+      },
+      {
+        "name": "Light first bag rounds (if you have a bag)",
+        "description": "Wrapped and gloved, hit at 30-50% power, focusing on a straight wrist and landing with the first two knuckles.",
+        "repsOrTime": "3 x 1 min / 1 min rest",
+        "notes": "Build power and volume slowly over weeks; sore knuckles mean too much too soon."
+      }
+    ],
+    "safetyNotes": {
+      "solo": "caution",
+      "text": "Wrapping and light bag work are fine alone. Shadowboxing needs no wraps or gloves. Never punch walls, trees or hard objects, and stop bag work at the first sign of joint pain in the hand or wrist.",
+      "stopIf": [
+        "pain, swelling or bruising over a knuckle or the back of the hand",
+        "your little finger looks crooked or crosses over the ring finger when you make a fist (possible fracture, get it checked)",
+        "pain at the base of the thumb or wrist that stays after training",
+        "numbness, tingling or colour change in the fingers (wrap too tight)"
+      ]
+    },
+    "equipment": [
+      "hand wraps (about 4.5 m, cotton, with Velcro)",
+      "boxing gloves 12-16 oz",
+      "heavy bag (optional)"
+    ],
+    "related": [
+      "jab",
+      "cross",
+      "safe-training-space",
+      "warm-up-and-care",
+      "shadowboxing"
+    ],
+    "searchKeywords": [
+      "hand wraps",
+      "how to wrap hands",
+      "wrapping hands",
+      "boxing gloves",
+      "glove size",
+      "oz gloves",
+      "what gloves to buy",
+      "do i need wraps",
+      "handwraps",
+      "wrapps",
+      "boxer's fracture",
+      "punching wall",
+      "knuckle pain",
+      "bag gloves"
+    ],
+    "quiz": [
+      {
+        "q": "When do you NEED wraps and gloves?",
+        "choices": [
+          "Shadowboxing in the air",
+          "Skipping",
+          "Any time you hit a bag, pads or anything solid",
+          "Never"
+        ],
+        "answer": 2,
+        "explain": "Impact is what injures the hand; shadowboxing has no impact."
+      },
+      {
+        "q": "What does a higher glove ounce number mean?",
+        "choices": [
+          "Harder punches",
+          "More padding",
+          "Smaller glove",
+          "Faster hands"
+        ],
+        "answer": 1,
+        "explain": "Heavier gloves add padding for protection; they do not make punches harder."
+      },
+      {
+        "q": "Punching a wall usually breaks which bone?",
+        "choices": [
+          "The thumb tip",
+          "The forearm",
+          "The bone behind the little finger (5th metacarpal)",
+          "The elbow"
+        ],
+        "answer": 2,
+        "explain": "That is the boxer's fracture, from punching a hard surface with a closed fist."
+      }
+    ],
+    "storyboard": [
+      "X-ray style hand: small bones light up; a fist hits a wall and the little-finger bone cracks red. Caption: 'Never bare-knuckle hard things.'",
+      "Thumb through the loop, 3 turns round the wrist, 3 round the knuckles.",
+      "The X across the back of the hand, then weaving between the fingers.",
+      "Finish at the wrist, Velcro closes, fist forms and throws a light punch.",
+      "Glove scale: 12, 14, 16 oz with a 'padding, not power' label; shadowboxing figure shown with bare hands and a green tick."
+    ],
+    "sources": [
+      {
+        "title": "How to Wrap Hands for Boxing",
+        "publisher": "Boxing Science",
+        "url": "https://boxingscience.co.uk/how-to-wrap-hands-for-boxing/"
+      },
+      {
+        "title": "How to Wrap Your Hands for Boxing (medically reviewed)",
+        "publisher": "Healthline",
+        "url": "https://www.healthline.com/health/how-to-wrap-hands-for-boxing"
+      },
+      {
+        "title": "How to Wrap Your Hands in 10 Easy Steps",
+        "publisher": "Title Boxing",
+        "url": "https://titleboxing.com/blogs/news/how-to-wrap-your-hands-in-10-easy-steps"
+      },
+      {
+        "title": "Boxer's Fracture",
+        "publisher": "Cleveland Clinic",
+        "url": "https://my.clevelandclinic.org/health/diseases/boxers-fracture"
+      },
+      {
+        "title": "Metacarpal Neck Fractures",
+        "publisher": "MSD Manual Professional Edition",
+        "url": "https://www.msdmanuals.com/professional/injuries-poisoning/fractures/metacarpal-neck-fractures"
+      },
+      {
+        "title": "Hand injuries in boxing (Loosemore, Lallemand, Beardsley 2016)",
+        "publisher": "Aspetar Sports Medicine Journal",
+        "url": "https://journal.aspetar.com/en/journals/volume-5-issue-1/hand-injuries-in-boxing"
+      },
+      {
+        "title": "Functional performance of the upper limb and the most common injuries in boxers (Giannatos et al. 2022)",
+        "publisher": "BMC Sports Science, Medicine and Rehabilitation / PMC",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9434859/"
+      },
+      {
+        "title": "What Boxing Gloves to Use",
+        "publisher": "ExpertBoxing",
+        "url": "https://expertboxing.com/what-boxing-gloves-to-use"
+      },
+      {
+        "title": "How To Choose Your Boxing Glove Sizing",
+        "publisher": "Everlast",
+        "url": "https://www.everlast.com/blogs/how-to-guides/how-to-choose-your-boxing-glove-sizing"
+      },
+      {
+        "title": "Boxing Glove Weights & Sizes Explained",
+        "publisher": "FightCamp",
+        "url": "https://blog.joinfightcamp.com/boxing-equipment/boxing-glove-ounces-explained/"
+      }
+    ]
+  },
+  {
+    "id": "safe-training-space",
+    "name": "Training safely alone: space, surfaces, red flags, what not to do solo",
+    "category": "SF",
+    "aka": [
+      "training space",
+      "home gym setup",
+      "solo training safety",
+      "training alone"
+    ],
+    "level": "beginner",
+    "tagline": "The right space and clear stop signs make solo training safe.",
+    "summary": "Training alone is fine for most boxing skills: shadowboxing, footwork, skipping and conditioning. You need enough clear space, a floor that is not slippery or rock-hard, and a plan for heat and hydration outside. Some things are never for solo or untrained practice, above all anything involving hits to the head.",
+    "whatItIs": "This is your checklist for where and how to train on your own. It covers room size and ceiling height, floors, training outdoors in heat, and red flags that mean stop now. It also draws a clear line: head contact (sparring, 'testing' punches on friends, letting someone hit you) needs a qualified coach, proper equipment and a club setting, never the living room or the park.",
+    "analogy": "Think of it like a pilot's pre-flight checklist: a minute of checks before you start saves you from the problems you never saw coming.",
+    "howToDoIt": [
+      "Clear a space at least about 2 x 2 m for shadowboxing and footwork (more is better): extend your arms and take a step in every direction without touching anything. This is a practical rule of thumb, not an official standard.",
+      "For skipping, check the ceiling and surroundings: swing the rope slowly once overhead and to the sides. If it touches the ceiling, a lamp or furniture, move somewhere else (outside or a taller room).",
+      "Floor: choose a non-slip, slightly forgiving surface: wooden floor, rubber gym mat or sports floor. Avoid bare concrete for jumping, wet tiles, rugs that slide, and uneven ground.",
+      "Wear cushioned trainers for skipping and footwork; socks on a smooth floor are slippery.",
+      "Outside in warm weather: train in the cooler morning or evening, avoid strong midday sun (roughly 11:00-15:00), wear light loose clothing, and drink water before, during and after.",
+      "Have your phone nearby and tell someone when you train hard alone, especially outdoors.",
+      "Never practise head contact alone or with untrained friends: no sparring, no 'light' hits to the head, no hitting each other for fun. Learn that only at a boxing club with a coach.",
+      "Know your red flags (see stopIf) and end the session at the first one."
+    ],
+    "southpaw": "Nothing flips; the same space and safety rules apply to everyone.",
+    "feelsLike": "You can move and punch freely without glancing at furniture, your feet grip the floor, and you feel hot and worked but clear-headed. Feeling confused, faint or sick is never part of normal training.",
+    "commonMistakes": [
+      {
+        "mistake": "Sparring or 'playing' head shots with friends",
+        "why": "Any blow to the head can cause concussion, and symptoms can appear hours or days later. Untrained people cannot control power or spot the signs.",
+        "fix": "Head contact only at a club with a qualified coach. 'If in doubt, sit it out.'"
+      },
+      {
+        "mistake": "Skipping in a low room or next to furniture",
+        "why": "The rope catches, you trip, or you hit lights and objects.",
+        "fix": "Do the slow swing check first; go outside or to a bigger room if it touches anything."
+      },
+      {
+        "mistake": "Jumping on concrete or slipping on smooth floors",
+        "why": "Hard surfaces raise the risk of shin splints; slippery floors cause falls and twisted ankles.",
+        "fix": "Use a rubber mat or wooden floor and wear trainers."
+      },
+      {
+        "mistake": "Training hard in midday heat without water",
+        "why": "Heat exhaustion can come on quickly and can turn into heatstroke, a medical emergency.",
+        "fix": "Train early or late, drink regularly, stop at the first dizziness or headache."
+      },
+      {
+        "mistake": "Punching walls, trees or posts outdoors",
+        "why": "Hard objects break hand bones (boxer's fracture).",
+        "fix": "Shadowbox outside; only hit a proper bag with wraps and gloves."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Pre-session space check",
+        "description": "Arms-out turn, one step in each direction, slow rope swing, floor grip test with your trainers.",
+        "repsOrTime": "1 min before every session",
+        "notes": "Move anything breakable; keep pets and small children out of the space."
+      },
+      {
+        "name": "Hot-day protocol",
+        "description": "Drink a glass of water before you start, have water within reach, take shade breaks between rounds, and shorten rounds when it is hot.",
+        "repsOrTime": "Every outdoor session",
+        "notes": "If someone feels unwell from heat: move them somewhere cool, cool their skin, give water; if not better within 30 minutes, call emergency services."
+      },
+      {
+        "name": "Red-flag card",
+        "description": "Save the stopIf list as a note or screenshot on your phone and read it once before training for the first few weeks.",
+        "repsOrTime": "Once per session",
+        "notes": "Knowing the signs in advance makes it easier to stop in time."
+      }
+    ],
+    "safetyNotes": {
+      "solo": "caution",
+      "text": "Shadowboxing, footwork, skipping and conditioning are fine alone in a clear, non-slip space. Anything with head contact is never solo or with untrained friends; after any blow to the head, stop for the day, get checked (in the UK, call NHS 111) and avoid contact sport for at least 3 weeks.",
+      "stopIf": [
+        "after any knock to the head: headache that gets worse, repeated vomiting, confusion, drowsiness, slurred speech, one pupil bigger than the other, weakness or numbness, or a seizure (call emergency services)",
+        "dizziness, headache, nausea, heavy sweating with pale clammy skin, or intense thirst in the heat (heat exhaustion: stop, cool down, drink)",
+        "hot skin that stops sweating, confusion or fainting in the heat (heatstroke: emergency)",
+        "chest pain, pressure or an irregular heartbeat",
+        "a fall where you hit your head, or a twisted ankle that swells"
+      ]
+    },
+    "equipment": [
+      "clear floor space about 2 x 2 m or more",
+      "rubber mat or wooden floor",
+      "cushioned trainers",
+      "water bottle",
+      "phone"
+    ],
+    "related": [
+      "warm-up-and-care",
+      "hand-wraps-and-gloves",
+      "jump-rope",
+      "shadowboxing",
+      "solo-footwork-drills"
+    ],
+    "searchKeywords": [
+      "training alone",
+      "boxing at home safely",
+      "how much space",
+      "ceiling height skipping",
+      "best floor for jumping",
+      "concussion signs",
+      "concusion",
+      "sparring with friends",
+      "training in heat",
+      "heat exhaustion",
+      "home gym",
+      "is it safe",
+      "outdoor boxing training"
+    ],
+    "quiz": [
+      {
+        "q": "Your friend wants to try 'light' sparring to the head in the garden. What is the safe answer?",
+        "choices": [
+          "Fine if you wear gloves",
+          "Fine if you go slowly",
+          "No: head contact only at a club with a qualified coach",
+          "Fine if you stop when someone gets hurt"
+        ],
+        "answer": 2,
+        "explain": "Any blow to the head can cause concussion, and untrained people cannot control power or spot the signs."
+      },
+      {
+        "q": "Which floor is best for skipping?",
+        "choices": [
+          "Bare concrete",
+          "Wet tiles",
+          "A rubber mat or wooden floor",
+          "A rug that slides"
+        ],
+        "answer": 2,
+        "explain": "A slightly forgiving, non-slip surface lowers impact and fall risk."
+      },
+      {
+        "q": "Which sign after a knock to the head needs emergency help?",
+        "choices": [
+          "Feeling a bit hungry",
+          "A headache that keeps getting worse, or repeated vomiting",
+          "Sweaty hands",
+          "Mild muscle soreness"
+        ],
+        "answer": 1,
+        "explain": "Worsening headache, repeated vomiting, confusion and similar signs are danger signs needing urgent care."
+      }
+    ],
+    "storyboard": [
+      "Top-down view of a room: a figure stretches arms out and steps in four directions; a 2 x 2 m square lights up.",
+      "Slow rope swing reveals a low lamp; the figure moves outside instead.",
+      "Floor cards: wood and rubber mat ticked; concrete, wet tile and sliding rug crossed out.",
+      "Sun icon over midday crossed out; figure trains in the evening with a water bottle.",
+      "Two friends lift gloves to spar in a garden; a big red 'Club and coach only' sign appears.",
+      "Red-flag card lists concussion and heat danger signs; phone shows the emergency number."
+    ],
+    "sources": [
+      {
+        "title": "Head injury and concussion",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/head-injury-and-concussion/"
+      },
+      {
+        "title": "Signs and Symptoms of Concussion (HEADS UP)",
+        "publisher": "US Centers for Disease Control and Prevention (CDC)",
+        "url": "https://www.cdc.gov/heads-up/signs-symptoms/"
+      },
+      {
+        "title": "Those with suspected concussion urged to 'sit it out' for at least 24 hours under new guidance",
+        "publisher": "England Boxing",
+        "url": "https://www.englandboxing.org/news_articles/those-with-suspected-concussion-urged-to-sit-it-out-for-at-least-24-hours-under-new-guidance/"
+      },
+      {
+        "title": "Heat exhaustion and heatstroke",
+        "publisher": "NHS",
+        "url": "https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/"
+      },
+      {
+        "title": "Shin splints: symptoms and causes",
+        "publisher": "Mayo Clinic",
+        "url": "https://www.mayoclinic.org/diseases-conditions/shin-splints/symptoms-causes/syc-20354105"
+      },
+      {
+        "title": "7 Benefits of Jumping Rope (Pete McCall)",
+        "publisher": "American Council on Exercise (ACE)",
+        "url": "https://www.acefitness.org/education-and-resources/lifestyle/blog/6395/7-benefits-of-jumping-rope/"
+      },
+      {
+        "title": "Boxer's Fracture",
+        "publisher": "Cleveland Clinic",
+        "url": "https://my.clevelandclinic.org/health/diseases/boxers-fracture"
+      }
+    ]
+  }
+]
