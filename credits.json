@@ -1,1 +1,222 @@
-[]
+[
+ {
+  "file": "img/stance.jpg",
+  "entry": "stance",
+  "title": "A Man Doing a Boxers Stance in the Concrete Yard Near the Building",
+  "creator": "cottonbro studio",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "source_url": "https://www.pexels.com/photo/a-man-doing-a-boxers-stance-in-the-concrete-yard-near-the-building-5320025/",
+  "alt": "Shirtless man in a side-on boxing stance with fists up, feet apart and knees bent, training alone on an empty concrete yard in sunlight"
+ },
+ {
+  "file": "img/guard.jpg",
+  "entry": "guard",
+  "title": "A woman in a black shirt and blue gloves",
+  "creator": "Roman Aguila",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "source_url": "https://unsplash.com/photos/a-woman-in-a-black-shirt-and-blue-gloves-Z4svqpRlucE",
+  "alt": "Woman with blue hand wraps holding her guard: rear fist pressed to her cheek, lead fist up, chin tucked"
+ },
+ {
+  "file": "img/step-and-drag.jpg",
+  "entry": "step-and-drag",
+  "title": "Barefooted People Wearing Black Shorts",
+  "creator": "Pavel Danilyuk",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "source_url": "https://www.pexels.com/photo/barefooted-people-wearing-black-shorts-6296023/",
+  "alt": "Two barefoot boxers seen from the waist down, knees bent and feet staggered, moving on a shiny gym floor"
+ },
+ {
+  "file": "img/pivot.jpg",
+  "entry": "pivot",
+  "title": "Boxers in Action Inside the Ring",
+  "creator": "Can Ceylan",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "source_url": "https://www.pexels.com/photo/boxers-in-action-inside-the-ring-36991480/",
+  "alt": "Close-up of boxers' feet in boxing boots turning and stepping on the canvas of a ring"
+ },
+ {
+  "file": "img/in-and-out.jpg",
+  "entry": "in-and-out",
+  "title": "Man Standing at the Middle of a Boxing Ring",
+  "creator": "Tima Miroshnichenko",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "source_url": "https://www.pexels.com/photo/man-standing-at-the-middle-of-a-boxing-ring-5750953/",
+  "alt": "Boxer in gloves stepping forward across an empty ring, seen through the ropes"
+ },
+ {
+  "file": "img/jab.jpg",
+  "entry": "jab",
+  "title": "Black and White Boxer in Training Focused Punch Pose",
+  "creator": "Amirr Zolfaghari",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "source_url": "https://www.pexels.com/photo/black-and-white-boxer-in-training-focused-punch-pose-30510202/",
+  "alt": "Black-and-white photo of a boxer in a hoodie throwing a straight lead-hand punch with the rear hand guarding his chin"
+ },
+ {
+  "file": "img/cross.jpg",
+  "entry": "cross",
+  "title": "Grayscale photo of woman in boxing gloves",
+  "creator": "Zachary Kadolph",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "source_url": "https://unsplash.com/photos/grayscale-photo-of-woman-in-boxing-gloves-bqzfgp5KATU",
+  "alt": "Black-and-white photo of a female boxer throwing a straight rear-hand punch toward the camera, other glove at her chin"
+ },
+ {
+  "file": "img/lead-hook.jpg",
+  "entry": "lead-hook",
+  "title": "A young man wearing red boxing gloves and a brown t-shirt",
+  "creator": "amir rostami",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "source_url": "https://unsplash.com/photos/a-young-man-wearing-red-boxing-gloves-and-a-brown-t-shirt-15gtnvA9EOk",
+  "alt": "Boxer in red gloves landing a bent-arm hook on a heavy bag, chalk dust bursting off the bag, rear glove held up"
+ },
+ {
+  "file": "img/uppercut.jpg",
+  "entry": "uppercut",
+  "title": "Man in Uppercut Boxing Position",
+  "creator": "Ketut Subiyanto",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "source_url": "https://www.pexels.com/photo/man-in-uppercut-boxing-position-4804052/",
+  "alt": "Man in black hand wraps holding a bent-arm, palm-up fist in front of him in an uppercut position, rear hand at his head"
+ },
+ {
+  "file": "img/one-two.jpg",
+  "entry": "one-two",
+  "title": "A man with a bald head wearing boxing gloves",
+  "creator": "Farkas Mario",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "source_url": "https://unsplash.com/photos/a-man-with-a-bald-head-wearing-boxing-gloves-47sz49fA4n8",
+  "alt": "Boxer against a black background with one arm fully extended in a straight punch and the other glove guarding his chin"
+ },
+ {
+  "file": "img/one-two-three.jpg",
+  "entry": "one-two-three",
+  "title": "Man Practicing Boxing",
+  "creator": "Gustavo Fring",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "source_url": "https://www.pexels.com/photo/man-practicing-boxing-6699109/",
+  "alt": "Boxer throwing a straight punch toward the camera in a gym, heavy bags blurred in the background"
+ },
+ {
+  "file": "img/slip-and-counter.jpg",
+  "entry": "slip-and-counter",
+  "title": "Men Training Box at the Gym",
+  "creator": "Cao Vi Ton",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "source_url": "https://www.pexels.com/photo/men-training-box-at-the-gym-17279421/",
+  "alt": "Pad session in a gym: a trainer swings a focus mitt while the boxer bends his knees and dips under it, gloves up"
+ },
+ {
+  "file": "img/shadowboxing.jpg",
+  "entry": "shadowboxing",
+  "title": "Woman Posing in Boxing Stance",
+  "creator": "Ron Lach",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "source_url": "https://www.pexels.com/photo/woman-posing-in-boxing-stance-8744795/",
+  "alt": "Black-and-white silhouette of a person shadowboxing alone in a gym with sunlight streaming through tall windows"
+ },
+ {
+  "file": "img/solo-footwork-drills.jpg",
+  "entry": "solo-footwork-drills",
+  "title": "A Man doing Fitness Drills",
+  "creator": "AirFit",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "source_url": "https://www.pexels.com/photo/a-man-doing-fitness-drills-6150631/",
+  "alt": "Man stepping quickly through an agility ladder laid on the ground in an outdoor training area"
+ },
+ {
+  "file": "img/jump-rope.jpg",
+  "entry": "jump-rope",
+  "title": "Person Doing Jump Rope",
+  "creator": "Pavel Danilyuk",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "source_url": "https://www.pexels.com/photo/person-doing-jump-rope-6339602/",
+  "alt": "Person skipping with a red jump rope on a rubber gym floor in front of a brick wall, seen from the chest down"
+ },
+ {
+  "file": "img/bodyweight-circuit.jpg",
+  "entry": "bodyweight-circuit",
+  "title": "Side View of a Man Doing Superman Push Ups",
+  "creator": "Abdulrhman Alkady",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "source_url": "https://www.pexels.com/photo/side-view-of-a-man-doing-superman-push-ups-4976936/",
+  "alt": "Man in mid-air during an explosive push-up over artificial turf in a gym"
+ },
+ {
+  "file": "img/warm-up-and-care.jpg",
+  "entry": "warm-up-and-care",
+  "title": "Man doing neck stretches on yoga mat at home",
+  "creator": "Vitaly Gariev",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "source_url": "https://unsplash.com/photos/man-doing-neck-stretches-on-yoga-mat-at-home-e6LQGYMe7wA",
+  "alt": "Man sitting cross-legged on a mat in a living room, tilting his head to one side in a gentle neck stretch"
+ },
+ {
+  "file": "img/hand-wraps-and-gloves.jpg",
+  "entry": "hand-wraps-and-gloves",
+  "title": "Close-Up Shot of a Person Wearing Hand Wraps",
+  "creator": "Ron Lach",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "source_url": "https://www.pexels.com/photo/close-up-shot-of-a-person-wearing-hand-bondage-8736750/",
+  "alt": "Close-up of two hands wrapped in red boxing hand wraps over the knuckles and wrists, against a dark background"
+ },
+ {
+  "file": "img/safe-training-space.jpg",
+  "entry": "safe-training-space",
+  "title": "Man in headphones boxing under a bridge",
+  "creator": "Vitaly Gariev",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "source_url": "https://unsplash.com/photos/man-in-headphones-boxing-under-a-bridge-ndwc6xxBLh8",
+  "alt": "Man in a jacket and headphones shadowboxing alone in an open space under a concrete bridge"
+ },
+ {
+  "file": "img/hero-1.jpg",
+  "entry": "hero-1",
+  "title": "Silhouette of Person Doing Shadow Boxing",
+  "creator": "Ron Lach",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "source_url": "https://www.pexels.com/photo/silhouette-of-person-doing-shadow-boxing-8744810/",
+  "alt": "Silhouetted boxer shadowboxing in a dark gym, shafts of sunlight falling across the floor from big windows"
+ },
+ {
+  "file": "img/hero-2.jpg",
+  "entry": "hero-2",
+  "title": "A Man in Black Tank Top Exercising in the Gym",
+  "creator": "Tima Miroshnichenko",
+  "license": "Pexels License",
+  "license_url": "https://www.pexels.com/license/",
+  "source_url": "https://www.pexels.com/photo/a-man-in-black-tank-top-exercising-in-the-gym-6388453/",
+  "alt": "Man in a black tank top skipping rope in a dim gym, the rope a motion blur, dumbbells and medicine balls behind him"
+ },
+ {
+  "file": "img/hero-3.jpg",
+  "entry": "hero-3",
+  "title": "A woman is punching a punching bag in a dark room",
+  "creator": "Pete Alexopoulos",
+  "license": "Unsplash License",
+  "license_url": "https://unsplash.com/license",
+  "source_url": "https://unsplash.com/photos/a-woman-is-punching-a-punching-bag-in-a-dark-room-la3cBBjHImk",
+  "alt": "Woman throwing a straight punch into a heavy bag in a dark room lit by a single warm light"
+ }
+]

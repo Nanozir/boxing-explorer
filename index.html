@@ -56,13 +56,13 @@ nav.main a:hover{color:var(--ink)}nav.main a[aria-current]{color:var(--ink);bord
 
 /* hero */
 .hero{position:relative;min-height:min(78vh,720px);display:flex;align-items:flex-end;overflow:hidden;background:#000}
-.hero .bg{position:absolute;inset:0;background-size:cover;background-position:center 30%;opacity:.62;animation:kb 26s ease-out both}
+.hero .bg{position:absolute;inset:0;background-size:cover;background-position:70% 40%;opacity:.62;animation:kb 26s ease-out both}
 @keyframes kb{from{transform:scale(1.08)}to{transform:scale(1)}}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,12,13,.1) 30%,rgba(12,12,13,.96) 100%)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(12,12,13,.85),rgba(12,12,13,.2) 60%),linear-gradient(180deg,transparent 50%,rgba(12,12,13,.96))}
 .hero .w{position:relative;z-index:1;padding-bottom:56px;width:100%}
 .hero h1{max-width:11ch}
 .hero h1 em{font-style:normal;color:var(--red)}
-.hero p{max-width:52ch;font-size:19px;color:#d7d4cc;margin:18px 0 28px}
+.hero p{max-width:52ch;font-size:19px;color:#d7d4cc;margin:18px 0 28px}.hero p.credit{font-size:12.5px;color:var(--mut);margin:22px 0 0}
 .btn{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;font:800 18px/1 var(--cond);letter-spacing:.08em;text-transform:uppercase;padding:16px 24px;border:0}
 .btn:hover{background:var(--redd)}
 .btn.ghost{background:none;border:2px solid var(--ink);padding:14px 22px}
@@ -251,10 +251,10 @@ footer a{color:var(--mut)}
 <script>
 /* ---------- strings (all UI text lives here so a language menu can be added later) ---------- */
 const STR={en:{
-  search:"Search techniques, drills, mistakes…",searchLabel:"Search",
+  search:"Search techniques, drills, mistakes…",kicker:"Solo boxing basics",searchLabel:"Search",
   heroA:"Learn to box",heroB:"at home.",heroP:"Practical skills for absolute beginners: stance, footwork, punches, combinations and solo drills you can do in a living room, a garden or a park.",
   start:"Start the beginner path",browse:"Browse all",entries:"techniques & drills",cats:"categories",solo:"can be done alone",
-  catsH:"Train by category",pathH:"The beginner path",pathL:"Start here",pathP:"Do them roughly in this order. Each one builds on the ones before it.",
+  catsH:"Train by category",catsH2:"Seven rooms of the gym",pathH:"The beginner path",pathL:"Start here",pathP:"Do them roughly in this order. Each one builds on the ones before it.",
   dayH:"Drill of the day",dayL:"Today",openDrill:"Open the full entry",allH:"Everything",allL:"The collection",
   howH:"How to do it",mistH:"Common mistakes",drillH:"Drills",quizH:"Check yourself",srcH:"Sources",
   round:"Round",southpaw:"Southpaw",feels:"What it should feel like",think:"Think of it like this",safetyH:"Safety",stopIf:"Stop if",
@@ -351,17 +351,17 @@ function sec(lab,h,inner,more){return `<section class="sec"><div class="w"><div 
 
 /* ---------- pages ---------- */
 function home(){
-  const heroC=CREDITS.find(c=>c.entry==="hero-1"),heroImg=heroC?heroC.file:(BY.shadowboxing&&BY.shadowboxing.photo?BY.shadowboxing.photo.file:"");
+  const heroC=CREDITS.find(c=>c.entry==="hero-3"),heroImg=heroC?heroC.file:(BY.shadowboxing&&BY.shadowboxing.photo?BY.shadowboxing.photo.file:"");
   const solo=DATA.filter(e=>(e.safetyNotes||{}).solo==="yes").length;
   const drills=DATA.filter(e=>(e.drills||[]).length),day=dayPick(drills),dd=day&&day.drills[0];
   view.innerHTML=`<section class="hero">${heroImg?`<div class="bg" style="background-image:url('${esc(heroImg)}')"></div>`:""}<div class="w">
-    <span class="lab" style="color:var(--red)">Boxing Explorer · Phase 1</span>
+    <span class="lab" style="color:var(--red)">${esc(S("kicker"))}</span>
     <h1>${esc(S("heroA"))} <em>${esc(S("heroB"))}</em></h1><p>${esc(S("heroP"))}</p>
     <div class="row"><a class="btn" href="#start">${esc(S("start"))} <i class="ph-bold ph-arrow-right"></i></a><a class="btn ghost" href="#all">${esc(S("browse"))}</a></div>
     <div class="stats"><div><b>${DATA.length}</b><span>${esc(S("entries"))}</span></div><div><b>${CATS.length}</b><span>${esc(S("cats"))}</span></div><div><b>${solo}</b><span>${esc(S("solo"))}</span></div></div>
-    ${heroC?`<p class="credit" style="margin:18px 0 0">${credit(heroC).replace(/^<p class="credit">|<\/p>$/g,"")}</p>`:""}
+    ${heroC?credit(heroC).replace('class="credit"','class="credit" style="margin-top:22px"'):""}
   </div></section>`
-  +sec(esc(S("catsH")),esc(S("catsH")).replace(/^.*$/,"Seven rooms of the gym"),`<div class="cats">${CATS.map(c=>`<a href="#${c.key}"><span class="code">${c.code}</span><span><b>${esc(c.name)}</b><br><span>${esc(c.blurb)}</span></span></a>`).join("")}</div>`)
+  +sec(esc(S("catsH")),esc(S("catsH2")),`<div class="cats">${CATS.map(c=>`<a href="#${c.key}"><span class="code">${c.code}</span><span><b>${esc(c.name)}</b><br><span>${esc(c.blurb)}</span></span></a>`).join("")}</div>`)
   +sec(esc(S("pathL")),esc(S("pathH")),`<p style="color:var(--mut);margin:-14px 0 24px">${esc(S("pathP"))}</p>`+pathList(),`<a class="more" href="#start">${esc(S("start"))} →</a>`)
   +(day?sec(esc(S("dayL")),esc(S("dayH")),`<div class="feat"><div class="pic" role="img" aria-label="${esc(day.photo?day.photo.alt:day.name)}" style="background-image:${big(day)}"></div><div class="txt"><span class="code">${esc(day.no)} · ${esc(day.name)}</span><h3 style="font-size:36px">${esc(dd.name)}</h3><div class="timer">${esc(dd.repsOrTime)}</div><p>${esc(dd.description)}</p>${dd.notes?`<p style="color:var(--mut);font-size:15px">${esc(dd.notes)}</p>`:""}<div>${soloTag(day)}</div><a class="btn" style="align-self:flex-start" href="#${esc(day.id)}">${esc(S("openDrill"))} <i class="ph-bold ph-arrow-right"></i></a></div></div>`):"")
   +sec(esc(S("allL")),esc(S("allH")),`<div class="grid">${DATA.map(card).join("")}</div>`).replace('<section class="sec">','<section class="sec" id="all">');
