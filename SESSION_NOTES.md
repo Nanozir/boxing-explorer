@@ -26,6 +26,10 @@ Last updated: 2026-12-08, Phase 1 in progress.
 - Reference project: `Nanozir/materials-explorer` (public), cloned read-only to `/home/claude/nanozir/materials-explorer`.
 - Commit trailers: `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>` and `Claude-Session: https://claude.ai/code/session_01HGSJPud5xGttpBDBwspPtG`. git user.name `NanPan`.
 
+- **Live site** (private claude.ai artifact, owner-only): https://claude.ai/artifact/5G6jE6dK39nJSottXfvP55
+  - slug `22803dc0-3dab-4cde-b2e3-c8674b3a7fac`, version `1796734206-44d1`, read mode `owner`.
+  - Publish with `mcp__claude-artifacts__publish_files` (patch mode), passing slug + base_version. Only publish files actually used (hero-1/2 are not).
+
 ## 4. Files
 | Path | What |
 |---|---|
@@ -43,7 +47,8 @@ Last updated: 2026-12-08, Phase 1 in progress.
 - Research done (19 entries). Technique reviewer: 23 fixes (lead-hook weight moves back to rear leg per England Boxing; 1-2 right shoulder shields chin; concussion guidance rewritten with UK grassroots guidelines; slip = outside slip first; units in cm; unsourced claims removed/softened). Unresolved: elbow-lockout warning only coach + general medical sources.
 - Photos: 22 (13 Pexels, 9 Unsplash). Weaker: uppercut (posed), pivot/step/in-and-out (feet/ring shots), one-two(-three) show single punch. Hero = hero-3 (bag, Unsplash).
 - Site: display names shortened in build script (long research names kept as aka). Search tuned (filler words dropped from index, exact alias bonus). Stance foot map: front foot forward, rear ~45° out, heel up; southpaw toggle mirrors it.
-- Visual/UX reviewer subagent run before publishing.
+- Visual/UX reviewer: 13 fixes (header overlap 901–1060 px, foot-map labels on mobile, small red text uses --redt #f5473b for AA contrast, tap targets ≥40 px, filter counts per result, Escape closes menu, mobile 'Start here' link, more strings moved into STR). Added jump-to buttons on detail pages and disabled empty filters. Phase 1 published.
+- UX ideas not done yet: Enter-opens-top-result hint, stacked credits table on mobile, drill of the day higher on mobile.
 
 ## 6. Design (Phase 1)
 - Ground #0c0c0d, panels #151517/#1c1c1f, ink #f1efea, muted #a3a19b, rules #2b2b2f, one red #e3241b; green/amber only in solo-safety tags.
