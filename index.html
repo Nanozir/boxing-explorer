@@ -301,7 +301,7 @@ function index(e){
   const F=[["name",10,e.name],["other name",8,(e.aka||[]).join(" | ")],["keyword",6,(e.searchKeywords||[]).join(" | ")],
     ["mistake",3,(e.commonMistakes||[]).map(m=>m.mistake).join(" | ")],["drill",3,(e.drills||[]).map(d=>d.name).join(" | ")],["equipment",2,(e.equipment||[]).join(" | ")],
     ["about",1,[e.tagline,e.summary,e.whatItIs,(e.howToDoIt||[]).join(" ")].join(" ")]];
-  e._f=F.map(([l,w,t])=>{const items=String(t||"").split(" | ").map(x=>norm(x).split(/\s+/).filter(Boolean).map(stem).join(" "));return {l,w,t:String(t||""),items,n:" "+items.join(" ")+" "}});
+  e._f=F.map(([l,w,t])=>{const items=String(t||"").split(" | ").map(x=>norm(x).split(/\s+/).filter(w=>w&&!STOP.has(w)).map(stem).join(" "));return {l,w,t:String(t||""),items,n:" "+items.join(" ")+" "}});
   for(const f of e._f.slice(0,3))for(const it of f.items)for(const w of it.split(" "))if(w.length>=4&&!VOCAB.has(w))VOCAB.set(w,w);
 }
 function tokens(q){return norm(q).split(/\s+/).filter(w=>w&&!STOP.has(w)).map(stem)}
@@ -313,7 +313,7 @@ function score(e,toks){
     if(!best)return null;tot+=best;if(!hit||bf.w>hit.w)hit=bf;
   }
   const ph=toks.join(" ");
-  for(const f of e._f){if(f.w>=6&&f.items.includes(ph)){tot+=f.w*2;hit=f;break}if(toks.length>1&&f.n.includes(" "+ph+" "))tot+=f.w}
+  for(const f of e._f){if(f.w>=6&&f.items.includes(ph)){tot+=f.w*5;hit=f;break}if(toks.length>1&&f.n.includes(" "+ph+" "))tot+=f.w*.5}
   return {s:tot,f:hit};
 }
 function snippet(f,toks){
