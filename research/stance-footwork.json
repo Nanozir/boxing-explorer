@@ -1,0 +1,569 @@
+[
+  {
+    "id": "stance",
+    "name": "Boxing stance (orthodox & southpaw)",
+    "category": "ST",
+    "aka": ["boxing stance", "fighting stance", "orthodox stance", "southpaw stance", "on-guard position"],
+    "level": "beginner",
+    "tagline": "The balanced base every punch, step and block starts from.",
+    "summary": "Your stance is how you place your feet, legs and body before you do anything else. A good stance keeps you balanced, lets you move in any direction and gives your punches a solid base. Every other entry on this site starts from it.",
+    "whatItIs": "In an orthodox stance you stand with your left foot forward and your right foot back, feet a bit wider than shoulder width, knees softly bent and your rear heel slightly raised. Your body is turned partly sideways, not square to the front and not fully side-on. Coaches differ on small details: some point the front foot straight at the target, others turn it in slightly (old manuals say about 40 degrees). Some want weight split 50/50, others a touch more on the front foot (about 55/45). All agree on the core: feet under your body, knees soft, back heel up, balanced and relaxed.",
+    "analogy": "Think of a table with two legs set diagonally: too narrow and it tips over, too wide and it cannot be moved. You want the width where it is stable but still easy to slide.",
+    "howToDoIt": [
+      "Stand with your feet about shoulder-width apart, toes pointing forward.",
+      "Take a natural step back with your right foot, so your left foot is in front. Your right toes should line up roughly with your left heel, a little to the side (not on one tightrope line).",
+      "Point your front foot forward or turned in slightly. Turn your back foot out to about 45 degrees.",
+      "Lift your back heel a little, about 2-3 cm, so that weight sits on the ball of your back foot. Your front heel can stay flat.",
+      "Bend both knees slightly. Never lock them straight.",
+      "Spread your weight roughly evenly between both feet, or slightly more on the front foot. You should feel you could step forward or back without first shifting your weight.",
+      "Let your hips and shoulders turn partly to the right, so your body is at an angle to the front, not facing it flat.",
+      "Relax your shoulders, tuck your chin and bring your hands up into your guard (see the guard entry)."
+    ],
+    "southpaw": "Everything mirrors: right foot and right hand in front, left foot back with its heel raised, body turned partly to the left.",
+    "feelsLike": "You feel springy and grounded at the same time, like you could push off in any direction. Your thighs work a little, but nothing strains. Someone giving you a gentle push from the front or side should not tip you over.",
+    "commonMistakes": [
+      {
+        "mistake": "Feet on one straight line (tightrope stance)",
+        "why": "You have almost no side-to-side balance and tip over easily when you punch or get pushed.",
+        "fix": "Keep a little sideways gap between your feet, like standing on two railway tracks, not one."
+      },
+      {
+        "mistake": "Stance too wide",
+        "why": "Your legs fight each other, you tire fast and you can barely move.",
+        "fix": "Rock side to side and narrow your feet until you feel tall but still heavy and stable."
+      },
+      {
+        "mistake": "Standing tall with straight legs",
+        "why": "Locked knees make you stiff and slow, and you lose balance when you move or punch.",
+        "fix": "Cue: soft knees, as if you are about to sit on a high stool."
+      },
+      {
+        "mistake": "Back heel flat on the floor",
+        "why": "You cannot push off quickly, and your rear punches lose drive.",
+        "fix": "Keep the back heel just off the floor, weight on the ball of the foot."
+      },
+      {
+        "mistake": "Square to the front, or fully side-on",
+        "why": "Square gives a bigger target and poor balance front-to-back; fully side-on shortens your rear hand's reach and hurts balance.",
+        "fix": "Stand at an angle in between: your lead shoulder slightly forward, your back shoulder still visible from the front."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Stance check in the mirror",
+        "description": "Get into stance in front of a mirror or phone camera. Check: feet a bit wider than shoulders, not on one line, knees soft, back heel up, body angled. Relax, step out, then get back in. Repeat.",
+        "repsOrTime": "10 resets, 2 sets",
+        "notes": "Filming from the side shows the knee bend and heel height better than a front mirror."
+      },
+      {
+        "name": "High and heavy width finder",
+        "description": "Stand feet together in stance shape and rock gently side to side. Widen bit by bit until rocking gets hard, then come back slightly until you feel tall but heavy. Mark that width with tape on the floor.",
+        "repsOrTime": "3 x 1 min",
+        "notes": "Use the tape marks later for footwork drills."
+      },
+      {
+        "name": "Hold and breathe",
+        "description": "Hold your stance with hands in guard and breathe calmly through your nose. Every 15 seconds, shake out, then retake the stance without looking at your feet.",
+        "repsOrTime": "3 x 1 min, 30 s rest",
+        "notes": "Builds the habit of finding the stance by feel."
+      }
+    ],
+    "safetyNotes": {
+      "solo": "yes",
+      "text": "Stance practice is safe alone on a flat, non-slippery floor; wear trainers or go barefoot on a mat, not socks on wood. If your knees ache, you are probably too wide or too low, so shorten and raise the stance before continuing.",
+      "stopIf": ["sharp pain in the knee or hip", "pain in the ball of the back foot that does not fade after rest", "dizziness or feeling faint"]
+    },
+    "equipment": ["none", "mirror or phone camera (optional)", "tape for floor marks (optional)"],
+    "related": ["guard", "step-and-drag", "pivot", "jab", "solo-footwork-drills"],
+    "searchKeywords": ["stance", "boxing stance", "how to stand", "orthodox", "southpaw", "fighting stance", "stance boxing", "stanse", "feet position", "where do my feet go", "left foot forward", "base", "balance"],
+    "quiz": [
+      {
+        "q": "In an orthodox stance, which foot is in front?",
+        "choices": ["Left foot", "Right foot", "Whichever feels comfortable each time", "Both feet side by side"],
+        "answer": 0,
+        "explain": "Orthodox means left foot and left hand forward. Southpaw is the mirror: right foot forward."
+      },
+      {
+        "q": "What should your back heel do in the stance?",
+        "choices": ["Stay flat and heavy", "Lift slightly so weight is on the ball of the foot", "Point straight at the target", "Lift as high as possible"],
+        "answer": 1,
+        "explain": "A slightly raised back heel lets you push off quickly and drive your rear punches."
+      },
+      {
+        "q": "Why is a stance with both feet on one straight line a problem?",
+        "choices": ["It looks wrong", "It is too wide", "You lose side-to-side balance", "It makes your punches too strong"],
+        "answer": 2,
+        "explain": "Feet on a tightrope line give you no sideways base, so you tip over easily."
+      }
+    ],
+    "storyboard": [
+      "A figure stands square, feet together; a gentle push from the side wobbles them.",
+      "The right foot steps back; floor guide lines show the two 'railway tracks' the feet sit on.",
+      "Close-up: back heel lifts slightly, knees soften; a small label shows the back foot at about 45 degrees.",
+      "Side view: body turns partly sideways, chin tucks, hands rise to guard.",
+      "Same push from the side: now the figure stays steady. Caption: balanced and ready to move.",
+      "Quick mirror flip shows the southpaw version."
+    ],
+    "sources": [
+      {"title": "Boxing Stance 101", "publisher": "ExpertBoxing", "url": "https://expertboxing.com/boxing-stance-101"},
+      {"title": "Perfect Boxing Stance Width", "publisher": "ExpertBoxing", "url": "https://expertboxing.com/perfect-boxing-stance-width"},
+      {"title": "How To Master Balance And Perfect Your Boxing Stance", "publisher": "Evolve MMA", "url": "https://evolve-mma.com/blog/how-to-master-balance-and-perfect-your-boxing-stance/"},
+      {"title": "A Beginner's Guide", "publisher": "Irish Athletic Boxing Association (IABA)", "url": "https://iaba.ie/boxing-rules/a-beginners-guide/"},
+      {"title": "Boxing (Edwin L. Haislet, 1940), Ch. I The Fundamental Position", "publisher": "A.S. Barnes / Internet Archive", "url": "https://ia902704.us.archive.org/35/items/Boxing/Boxing_by_Edwin_Haislet.pdf"},
+      {"title": "Fundamentals of Footwork", "publisher": "Title Boxing", "url": "https://www.titleboxing.com/news/fundamentals-of-footwork"}
+    ]
+  },
+  {
+    "id": "guard",
+    "name": "The guard (hands up, chin down)",
+    "category": "ST",
+    "aka": ["guard", "hands up", "high guard", "basic guard", "cover"],
+    "level": "beginner",
+    "tagline": "Hands up, chin down, elbows in: your built-in shield.",
+    "summary": "The guard is where your hands, elbows and chin sit while you are not punching. It protects your head and body and is also the place every punch starts from and returns to. Learning to keep it, even when tired, is one of the most important beginner habits.",
+    "whatItIs": "In a basic guard your rear (right) fist sits by your chin or cheek, your lead (left) fist is up at about face height a little in front of you, your elbows point down and stay close to your ribs, and your chin is tucked. You look forward between or over your gloves. Coaches differ on how far forward the lead hand sits: some keep it close to the face, others hold it up to 30-45 cm out in front to measure distance and catch punches early. Both are fine for beginners as long as the hand stays up at face height.",
+    "analogy": "Think of your guard as a car's seatbelt: it does nothing exciting, but you put it on every time and it saves you when something goes wrong.",
+    "howToDoIt": [
+      "Start from your stance.",
+      "Make loose fists. Do not squeeze hard; tension tires your arms fast.",
+      "Bring your right fist up so it touches or nearly touches your right cheek or the side of your chin.",
+      "Raise your left fist to about eye or nose height, a little in front of your face, so you can still see over or past it.",
+      "Let your elbows hang down and close to your sides, covering your ribs. Do not flare them out like wings.",
+      "Tuck your chin down a little towards your chest and keep your eyes looking forward, not at the floor.",
+      "Relax your shoulders. They should not be hunched up to your ears.",
+      "After every punch, bring the hand straight back to this exact spot."
+    ],
+    "southpaw": "Mirror it: right hand is the lead hand in front, left hand is the rear hand by the chin.",
+    "feelsLike": "Your arms feel light and loose, not clenched. Your forearms and elbows feel like a frame around your face and ribs. Your neck feels slightly tucked but not cramped, and you can see clearly ahead.",
+    "commonMistakes": [
+      {
+        "mistake": "Hands drop when you get tired or after punching",
+        "why": "This is the most common way beginners get hit in real training; the face is left open.",
+        "fix": "Cue: 'punch and back home'. Snap each hand straight back to your cheek, and shorten the round before form breaks down."
+      },
+      {
+        "mistake": "Chin up, looking down the nose",
+        "why": "A raised chin exposes the jaw, the most vulnerable spot.",
+        "fix": "Imagine holding a tennis ball between your chin and chest."
+      },
+      {
+        "mistake": "Elbows flared out wide",
+        "why": "Your ribs and body are open, and punches start from a wide, slow position.",
+        "fix": "Keep your elbows pointing at the floor and brushing your sides."
+      },
+      {
+        "mistake": "Gloves held so high they block your view",
+        "why": "You cannot see what is coming, so you react late.",
+        "fix": "Keep a clear line of sight between or over your fists."
+      },
+      {
+        "mistake": "Clenched fists and hunched shoulders",
+        "why": "Constant tension burns energy and makes punches slower.",
+        "fix": "Loose fists, shoulders down; only tighten for the instant of contact."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Phone and microphone",
+        "description": "Hold your lead hand by your ear like a phone and your rear hand by your chin like a microphone. Shadowbox slow jabs and crosses, returning each hand to the phone or microphone spot after every punch.",
+        "repsOrTime": "3 x 1 min",
+        "notes": "Go slowly; the goal is the return path, not speed."
+      },
+      {
+        "name": "Coin under the jaw",
+        "description": "Place your rear fist under your jaw with a coin (or folded sock) pinched between fist and jaw. Move around and throw jabs with the lead hand only. Do not drop the coin.",
+        "repsOrTime": "3 x 1 min, 30 s rest",
+        "notes": "Teaches the rear hand to stay home while the other hand works."
+      },
+      {
+        "name": "Mirror guard check",
+        "description": "Shadowbox in front of a mirror or film yourself. Every 20 seconds, freeze and check: chin down, rear fist at cheek, elbows down, shoulders relaxed.",
+        "repsOrTime": "2 x 2 min",
+        "notes": "Watch the last 30 seconds of each round especially; that is when hands drop."
+      }
+    ],
+    "safetyNotes": {
+      "solo": "yes",
+      "text": "Holding a guard alone is safe; the only common problem is neck and shoulder tension, so keep the chin tuck gentle and the shoulders relaxed. Never test your guard by having an untrained friend hit you in the head; head contact needs a coach, a supervised partner and proper gear.",
+      "stopIf": ["neck pain or stiffness that keeps getting worse", "tingling or numbness down an arm", "shoulder pain that is sharp rather than tired"]
+    },
+    "equipment": ["none", "a coin or folded sock (for the coin drill)", "mirror or phone camera (optional)"],
+    "related": ["stance", "jab", "cross", "shadowboxing", "slip-and-counter"],
+    "searchKeywords": ["guard", "hands up", "keep hands up", "chin down", "boxing guard", "how to hold hands", "gaurd", "defence", "defense position", "protect face", "elbows in", "high guard"],
+    "quiz": [
+      {
+        "q": "Where should your rear (right) fist sit in a basic orthodox guard?",
+        "choices": ["Down by your hip", "By your cheek or chin", "Stretched out in front", "On top of your head"],
+        "answer": 1,
+        "explain": "The rear hand stays close to the face, protecting the chin and ready to punch."
+      },
+      {
+        "q": "What should your elbows do?",
+        "choices": ["Flare out wide", "Point down and stay near your ribs", "Point at the target", "Lock straight"],
+        "answer": 1,
+        "explain": "Elbows down and in protect your body and keep punches starting from a tight position."
+      },
+      {
+        "q": "When do beginners most often drop their hands?",
+        "choices": ["At the start of a round", "When they are tired or right after punching", "Only when standing still", "Never"],
+        "answer": 1,
+        "explain": "Fatigue and lazy returns after punches are the classic reasons the guard drops."
+      }
+    ],
+    "storyboard": [
+      "A figure in stance with hands hanging low; a soft red highlight shows the open jaw.",
+      "Rear fist rises to the cheek, lead fist rises in front of the face; label: 'loose fists'.",
+      "Elbows swing down to the ribs; chin tucks with a tennis-ball icon between chin and chest.",
+      "The figure throws a jab and the hand snaps back to the same spot; a dotted line shows the return path.",
+      "Clock graphic speeds up to show tiredness; hands start to sag, then reset. Caption: 'punch and back home'."
+    ],
+    "sources": [
+      {"title": "10 Tips And Drills To Keep Your Hands Up And Maintain Great Defense In Boxing", "publisher": "Evolve MMA", "url": "https://evolve-mma.com/blog/10-tips-and-drills-to-keep-your-hands-up-and-maintain-great-defense-in-boxing/"},
+      {"title": "Boxing Stance 101", "publisher": "ExpertBoxing", "url": "https://expertboxing.com/boxing-stance-101"},
+      {"title": "How To Master Balance And Perfect Your Boxing Stance", "publisher": "Evolve MMA", "url": "https://evolve-mma.com/blog/how-to-master-balance-and-perfect-your-boxing-stance/"},
+      {"title": "A Beginner's Guide", "publisher": "Irish Athletic Boxing Association (IABA)", "url": "https://iaba.ie/boxing-rules/a-beginners-guide/"},
+      {"title": "Boxing Guards 101", "publisher": "Evolve MMA", "url": "https://evolve-mma.com/blog/boxing-guards-101/"},
+      {"title": "Boxing (Edwin L. Haislet, 1940), Ch. I The Fundamental Position", "publisher": "A.S. Barnes / Internet Archive", "url": "https://ia902704.us.archive.org/35/items/Boxing/Boxing_by_Edwin_Haislet.pdf"}
+    ]
+  },
+  {
+    "id": "step-and-drag",
+    "name": "Basic step (step and drag)",
+    "category": "FT",
+    "aka": ["step-drag", "shuffle step", "push step", "step and slide", "basic footwork"],
+    "level": "beginner",
+    "tagline": "Move one foot, follow with the other, keep your stance.",
+    "summary": "The basic step is how boxers move forward, back and sideways without losing their stance. One foot steps a short distance, the other follows the same distance, and you end up in the same shape you started. It is the core of all boxing footwork.",
+    "whatItIs": "The rule is simple: the foot closest to where you want to go moves first. Going forward, the front foot steps and the back foot follows. Going back, the back foot steps and the front foot follows. Going left (orthodox), the left foot leads; going right, the right foot leads. Steps are small, only a few centimetres to a short stride, and your feet never cross or come together. Note on the name: some coaches dislike the word 'drag' because the back foot should be pushed and placed, not scraped along, so you may also hear 'push step' or 'step and slide'. It is the same movement.",
+    "analogy": "Move like an inchworm, not a person walking: the front part moves, the back part catches up, and the body keeps the same length.",
+    "howToDoIt": [
+      "Start in your stance with your guard up.",
+      "Forward: push lightly off the ball of your back foot and slide your front foot forward a short distance, about 5-15 cm.",
+      "Bring your back foot forward the same distance so your stance width is exactly as before.",
+      "Back: push lightly off your front foot and step your back foot back the same short distance, then bring the front foot back to match.",
+      "Left (orthodox): step the left foot left first, then bring the right foot the same distance.",
+      "Right (orthodox): step the right foot right first, then bring the left foot the same distance.",
+      "Stay on the balls of your feet, keep your knees soft and keep your head at the same height. No hopping.",
+      "Check after every step: same width, feet not crossed, hands still up."
+    ],
+    "southpaw": "Front and back still work the same way; sideways flips, so going right the right (front) foot leads and going left the left (back) foot leads.",
+    "feelsLike": "Light and smooth, like gliding on a slightly slippery floor. Your head stays level, and after every step you feel you could punch right away without adjusting your feet.",
+    "commonMistakes": [
+      {
+        "mistake": "Crossing your feet or bringing them together",
+        "why": "You lose your base, cannot punch and are easy to knock off balance.",
+        "fix": "Rule: the foot nearest your direction moves first, and the gap between your feet never changes."
+      },
+      {
+        "mistake": "Steps too big, or jumping",
+        "why": "Big steps and hops cost energy and leave you off balance mid-air.",
+        "fix": "Keep steps small and keep at least one foot touching the floor almost all the time."
+      },
+      {
+        "mistake": "Back foot scraping along flat behind you",
+        "why": "You move slowly and your stance gets shorter with each step.",
+        "fix": "Push off the ball of the back foot and place it, do not drag the whole sole."
+      },
+      {
+        "mistake": "Stance narrows or stretches as you move",
+        "why": "You end up too narrow (wobbly) or too wide (stuck) after a few steps.",
+        "fix": "Both feet move the same distance; check against tape marks on the floor."
+      },
+      {
+        "mistake": "Rocking back off the front heel or leaning when stepping back",
+        "why": "You go off balance and your head goes up and back, a bad position.",
+        "fix": "Step back with the feet; keep your upper body upright and over your hips."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Four-direction step drill",
+        "description": "From your stance: 3 small steps forward, 3 back, 3 left, 3 right. Reset stance and repeat. Say the rule in your head: 'nearest foot first'.",
+        "repsOrTime": "3 x 2 min, 1 min rest",
+        "notes": "Go slowly for the first round, then a little quicker. Hands up all the time."
+      },
+      {
+        "name": "Tape line step drill",
+        "description": "Put a strip of tape on the floor. Stand with the tape running between your feet, front toes and back heel either side. Step forward and back along it, checking that your feet stay in the same position relative to the line.",
+        "repsOrTime": "3 x 1 min",
+        "notes": "Shows quickly if your stance narrows or your feet cross."
+      },
+      {
+        "name": "Step and jab",
+        "description": "Step forward and throw a light jab as the front foot lands. Step back. Repeat, then add stepping left and right between jabs.",
+        "repsOrTime": "3 x 1 min",
+        "notes": "Do not lock the elbow out hard; keep the punch relaxed."
+      }
+    ],
+    "safetyNotes": {
+      "solo": "yes",
+      "text": "Fine alone on a flat, dry, non-slippery surface with at least 2 x 2 m of clear space; outdoors, check for holes, roots and loose gravel that can twist an ankle. Wear trainers with a flat sole rather than running shoes with high cushioned heels if you can.",
+      "stopIf": ["sharp pain in the ankle or knee", "your ankle rolls or feels unstable", "pain in the ball of the foot that gets worse"]
+    },
+    "equipment": ["none", "tape for floor marks (optional)"],
+    "related": ["stance", "in-and-out", "pivot", "solo-footwork-drills", "jab"],
+    "searchKeywords": ["step and drag", "step drag", "footwork", "how to move in boxing", "shuffle", "push step", "step and slide", "foot work", "moving forward boxing", "dont cross feet", "basic step", "stepdrag"],
+    "quiz": [
+      {
+        "q": "You want to step forward. Which foot moves first?",
+        "choices": ["The back foot", "The front foot", "Both at once with a jump", "It does not matter"],
+        "answer": 1,
+        "explain": "The foot closest to the direction you are going moves first. Forward means front foot first."
+      },
+      {
+        "q": "You are orthodox and want to move to your right. Which foot moves first?",
+        "choices": ["Left foot", "Right foot", "Either foot", "Neither, you pivot"],
+        "answer": 1,
+        "explain": "Your right foot is nearest the right side, so it moves first and the left follows."
+      },
+      {
+        "q": "What is the main thing to avoid when moving sideways?",
+        "choices": ["Keeping your hands up", "Small steps", "Crossing your feet", "Staying on the balls of your feet"],
+        "answer": 2,
+        "explain": "Crossed feet mean no base: you cannot punch and you are easy to topple."
+      }
+    ],
+    "storyboard": [
+      "Top-down view of two footprints in stance, with a small arrow pointing forward.",
+      "Front footprint slides forward; back footprint follows the same distance. Caption: 'nearest foot first'.",
+      "Arrows for back, left and right show which footprint moves first in each direction.",
+      "A wrong version: the feet cross and the figure wobbles; red X.",
+      "Side view: the figure glides across the floor, head level, hands up.",
+      "Ends with a step and a jab as the front foot lands."
+    ],
+    "sources": [
+      {"title": "Basic Boxing Footwork Drills", "publisher": "ExpertBoxing", "url": "https://expertboxing.com/basic-boxing-footwork-drills"},
+      {"title": "Beginner Footwork Basics Tutorial For Boxing & Kickboxing", "publisher": "FightCamp", "url": "https://blog.joinfightcamp.com/training/beginner-footwork-basics-tutorial-for-boxing-kickboxing/"},
+      {"title": "Footwork: Moving In and Out", "publisher": "MyBoxingCoach", "url": "https://www.myboxingcoach.com/footwork-moving-in-and-out"},
+      {"title": "Boxing (Edwin L. Haislet, 1940), Ch. IV Fundamental Footwork", "publisher": "A.S. Barnes / Internet Archive", "url": "https://ia902704.us.archive.org/35/items/Boxing/Boxing_by_Edwin_Haislet.pdf"},
+      {"title": "Fundamentals of Footwork", "publisher": "Title Boxing", "url": "https://www.titleboxing.com/news/fundamentals-of-footwork"},
+      {"title": "A Beginner's Guide", "publisher": "Irish Athletic Boxing Association (IABA)", "url": "https://iaba.ie/boxing-rules/a-beginners-guide/"}
+    ]
+  },
+  {
+    "id": "pivot",
+    "name": "The pivot",
+    "category": "FT",
+    "aka": ["pivot", "lead-foot pivot", "pivot step", "turn", "swivel"],
+    "level": "beginner",
+    "tagline": "Spin on your front foot to change angle without stepping away.",
+    "summary": "A pivot turns your whole stance to a new angle by spinning on the ball of your front foot while your back foot swings around. It lets you change direction or get off a straight line without backing up. For beginners it is a simple way to learn that footwork is not only forward and back.",
+    "whatItIs": "In the basic lead-foot pivot (orthodox), your left foot is the hinge. You spin on the ball of that foot while your right foot swings around in an arc, usually to your left (think 'back foot swings left'). You finish in your normal stance, now facing a new direction. Coaches differ on size: some teach small 10-15 degree pivots first and add bigger ones later, others teach about 45 degrees as the standard turn. Start small; 90 degrees is an occasional extra, not the norm.",
+    "analogy": "Your front foot is the pin of a compass and your back foot draws the circle. The pin turns on the spot; it never lifts off the paper.",
+    "howToDoIt": [
+      "Start in your stance with your guard up and your weight evenly spread.",
+      "Lift your front heel very slightly so you are on the ball of your front foot.",
+      "Push lightly off the ball of your back foot and swing it around to your left in a small arc, as if drawing a curve on the floor.",
+      "At the same time, turn the ball of your front foot on the spot so your front toes follow the turn. Do not leave the front foot stuck facing the old direction.",
+      "Let your hips and shoulders turn with your feet as one unit. Do not swing the upper body ahead of the feet.",
+      "Keep your head level and your weight centred or slightly back. Do not fall forward over your front leg.",
+      "Stop in a normal stance, now facing a new angle. Start with about 15 degrees, then work up to about 45 degrees.",
+      "Practise the other direction too: turn the front foot on the spot and swing the back foot to the right."
+    ],
+    "southpaw": "Your right (front) foot is the hinge and your left back foot swings; the most common pivot direction is to your right.",
+    "feelsLike": "A smooth, quiet turn on the ball of the front foot, like a door on a hinge. Your knees stay soft, your front knee feels no twist, and you end up balanced and ready to punch straight away.",
+    "commonMistakes": [
+      {
+        "mistake": "Front foot stays flat and fixed while the body turns",
+        "why": "The knee twists while the foot is stuck to the floor, which strains the knee and can injure it.",
+        "fix": "Turn on the ball of the front foot so the toes, knee and hips all turn together."
+      },
+      {
+        "mistake": "Leaning forward over the front leg",
+        "why": "You go off balance, your head drifts forward and you cannot move again quickly.",
+        "fix": "Keep your weight centred or slightly back; head stays over your hips."
+      },
+      {
+        "mistake": "Swinging the whole upper body first",
+        "why": "You over-rotate, lose balance and your guard opens.",
+        "fix": "Feet lead the turn; a small shoulder turn is enough."
+      },
+      {
+        "mistake": "Crossing your legs or ending up square",
+        "why": "You finish without a stance and cannot punch or move.",
+        "fix": "Check at the end of each pivot: same stance width, feet not crossed, body angled."
+      },
+      {
+        "mistake": "Head or chin lifting during the turn",
+        "why": "Your chin is exposed and your balance gets worse.",
+        "fix": "Keep the chin tucked and the head at the same height through the whole turn."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Clock-face pivots",
+        "description": "Put a tape cross on the floor and place your front foot on the centre. Pivot small amounts (about 15 degrees) in one direction, stopping in stance each time, then go back the other way.",
+        "repsOrTime": "3 x 1 min, 30 s rest",
+        "notes": "Go slowly. Only increase to 45 degrees once small pivots feel easy and pain-free."
+      },
+      {
+        "name": "Pivot and punch",
+        "description": "Pivot about 15-45 degrees, then immediately throw a light jab or jab-cross to check your balance. If you wobble, the pivot was too big or your weight drifted.",
+        "repsOrTime": "3 x 1 min",
+        "notes": "Relaxed punches; no hard elbow lockout."
+      },
+      {
+        "name": "Step-step-pivot",
+        "description": "Two small steps forward, pivot left, two small steps forward, pivot left again. Continue around a square.",
+        "repsOrTime": "2 x 2 min",
+        "notes": "Combines the basic step and the pivot so they become one movement."
+      }
+    ],
+    "safetyNotes": {
+      "solo": "caution",
+      "text": "Safe alone, but the knee is the weak point: twisting the knee while the foot is planted is a known cause of knee ligament and cartilage injuries. Pivot only on a smooth surface where the ball of your foot can turn (not grippy rubber mats or grass with studs), keep the knee soft and the foot turning with it, and start small.",
+      "stopIf": ["sharp pain in the knee, especially on the inside", "a pop in the knee, or the knee feels like it will give way", "the knee swells, locks or will not straighten", "ankle pain or the ankle rolls"]
+    },
+    "equipment": ["none", "tape for floor marks (optional)"],
+    "related": ["stance", "step-and-drag", "in-and-out", "lead-hook", "solo-footwork-drills"],
+    "searchKeywords": ["pivot", "pivoting", "boxing pivot", "how to turn", "change angle", "pivit", "turn on front foot", "spin around", "lead foot pivot", "angles boxing", "swivel"],
+    "quiz": [
+      {
+        "q": "In an orthodox lead-foot pivot, which foot is the hinge?",
+        "choices": ["The back (right) foot", "The front (left) foot", "Both feet lift together", "Neither, you jump"],
+        "answer": 1,
+        "explain": "You spin on the ball of the front foot while the back foot swings around."
+      },
+      {
+        "q": "Why should the front foot turn instead of staying flat and fixed?",
+        "choices": ["It looks better", "To avoid twisting the knee", "To make the pivot bigger", "It does not matter"],
+        "answer": 1,
+        "explain": "A planted foot with a turning body twists the knee, which can injure it."
+      },
+      {
+        "q": "What size pivot should a beginner start with?",
+        "choices": ["Small, about 15 degrees", "Always 180 degrees", "At least 90 degrees", "As big as possible"],
+        "answer": 0,
+        "explain": "Small pivots build balance first. Work up to about 45 degrees; bigger turns are occasional."
+      }
+    ],
+    "storyboard": [
+      "Top-down view: front footprint becomes a compass pin, back footprint has a curved dotted arc.",
+      "The back foot swings along the arc while the front foot turns on its ball; angle label: 15 degrees.",
+      "Side view: hips and shoulders turn with the feet, head stays level, hands up.",
+      "Wrong version: front foot stays fixed, a red glow appears at the knee. Caption: 'turn the foot, not just the knee'.",
+      "The figure pivots 45 degrees and throws a jab in the new direction, balanced."
+    ],
+    "sources": [
+      {"title": "Footwork: The Pivot", "publisher": "MyBoxingCoach", "url": "https://www.myboxingcoach.com/footwork-the-pivot/"},
+      {"title": "3 Reasons Why You Should Add Pivoting To Your Boxing Game", "publisher": "Evolve MMA", "url": "https://evolve-mma.com/blog/3-reasons-why-you-should-add-pivoting-to-your-boxing-game/"},
+      {"title": "Basic Boxing Footwork Drills", "publisher": "ExpertBoxing", "url": "https://expertboxing.com/basic-boxing-footwork-drills"},
+      {"title": "Boxing (Edwin L. Haislet, 1940), Ch. II The Turn or Pivot", "publisher": "A.S. Barnes / Internet Archive", "url": "https://ia902704.us.archive.org/35/items/Boxing/Boxing_by_Edwin_Haislet.pdf"},
+      {"title": "Knee Sprains and Related Injuries", "publisher": "MSD Manual (Consumer Version)", "url": "https://www.msdmanuals.com/home/injuries-and-poisoning/sprains-and-other-soft-tissue-injuries/knee-sprains-and-related-injuries"},
+      {"title": "Knee injuries", "publisher": "Better Health Channel (Victoria State Government)", "url": "https://betterhealth.vic.gov.au/health/conditionsandtreatments/knee-injuries"}
+    ]
+  },
+  {
+    "id": "in-and-out",
+    "name": "Moving in and out",
+    "category": "FT",
+    "aka": ["in and out", "in-and-out footwork", "hit and move", "stepping in and out", "range control"],
+    "level": "beginner",
+    "tagline": "Step in to punch, step out before anything comes back.",
+    "summary": "Moving in and out means stepping into punching range, throwing, and stepping back out again. It uses the basic step at speed and teaches you to control distance, which is the base of both offence and defence. It is easy to practise alone.",
+    "whatItIs": "You start just out of range of a target (a bag, a tape mark or an imaginary opponent). You push off your back foot to step in with the front foot, punch as or just after it lands, then push off your front foot to step back out with the back foot first. Both feet always move the same distance, so your stance never changes. Steps are short and quick; you are making or closing a small gap, not running away. Coaches add that you should move with purpose: bouncing in and out with no reason just wastes energy.",
+    "analogy": "Like dipping a toe into cold water and pulling it back: quick in, quick out, never standing there longer than needed.",
+    "howToDoIt": [
+      "Stand in your stance, guard up, just out of reach of your target. Mark the spot with tape if you like.",
+      "Move in: push off the ball of your back foot so your front foot slides forward a short step, about one foot length or less.",
+      "Bring your back foot up the same distance so your stance is unchanged.",
+      "Throw a light jab as or just after your front foot lands.",
+      "Move out: push off the ball of your front foot so your back foot steps back first.",
+      "Bring the front foot back the same distance. You are back on your starting mark, guard up.",
+      "Keep your head level and your feet close to the floor; it is a quick glide, not a hop.",
+      "Once smooth, vary the rhythm: sometimes in-out quickly, sometimes pause outside before going in again."
+    ],
+    "southpaw": "Exactly the same movement; just your right foot is the front foot that leads in and your left foot is the back foot that leads out.",
+    "feelsLike": "Quick and springy through the balls of your feet, with your legs doing the work and your upper body staying calm. You land each time in a stance that feels ready, not stretched or squashed.",
+    "commonMistakes": [
+      {
+        "mistake": "Leaning in with the head instead of stepping in with the feet",
+        "why": "Your head arrives first and stays in range, and you lose balance.",
+        "fix": "Feet carry the body; head stays over your hips the whole time."
+      },
+      {
+        "mistake": "Back foot does not follow (stance stretches)",
+        "why": "You end up too long, stuck and unable to step out quickly.",
+        "fix": "Every step is a pair: front foot moves, back foot follows the same distance."
+      },
+      {
+        "mistake": "Stepping out too far or running backwards",
+        "why": "It costs energy and leaves you too far away to punch back.",
+        "fix": "Step out just enough to be out of range, then be ready to come back in."
+      },
+      {
+        "mistake": "Dropping the hands on the way out",
+        "why": "Leaving is when a real opponent often follows you with a punch.",
+        "fix": "Hands come back to guard before or as your back foot moves."
+      },
+      {
+        "mistake": "Flat feet or narrowing stance",
+        "why": "You move slowly and lose your base.",
+        "fix": "Stay on the balls of your feet and keep the same foot width throughout."
+      }
+    ],
+    "drills": [
+      {
+        "name": "Tape-line in and out",
+        "description": "Put two tape lines on the floor about 30 cm apart. Start with your front foot on the back line. Step in so your front foot reaches the front line, jab, step back out to the back line.",
+        "repsOrTime": "3 x 1 min, 30 s rest",
+        "notes": "Count reps per minute only after the form is clean."
+      },
+      {
+        "name": "In-and-out with rhythm changes",
+        "description": "Shadowbox in front of a wall marker or hanging towel. Mix quick in-jab-out, double jab then out, and pauses outside before stepping in again.",
+        "repsOrTime": "3 x 2 min, 1 min rest",
+        "notes": "Do not touch the wall or towel hard; stop the punch in the air with a soft elbow."
+      },
+      {
+        "name": "In, out, pivot",
+        "description": "Step in and jab, step out, then pivot about 15-45 degrees and repeat from the new angle.",
+        "repsOrTime": "2 x 2 min",
+        "notes": "Links this entry with the pivot so you do not only move in straight lines."
+      }
+    ],
+    "safetyNotes": {
+      "solo": "yes",
+      "text": "Fine alone in a clear space at least 2-3 m long on a flat, dry floor; check behind you before stepping back, since tripping backwards is the main risk. Punch the air or a proper bag, never a wall, tree or other hard object.",
+      "stopIf": ["sharp pain in the ankle, knee or calf", "your ankle rolls or you trip", "dizziness or feeling faint"]
+    },
+    "equipment": ["none", "tape for floor marks (optional)", "heavy bag (optional)"],
+    "related": ["step-and-drag", "stance", "jab", "one-two", "solo-footwork-drills"],
+    "searchKeywords": ["in and out", "moving in and out", "in-out footwork", "hit and move", "step in step out", "distance boxing", "range", "in n out", "how to get close", "how to back off", "stepping back boxing", "hit and run"],
+    "quiz": [
+      {
+        "q": "When you move out (backwards), which foot moves first?",
+        "choices": ["Front foot", "Back foot", "Both together with a jump", "Neither, you lean back"],
+        "answer": 1,
+        "explain": "Push off the front foot and let the back foot step back first, then the front follows."
+      },
+      {
+        "q": "What should carry you into range?",
+        "choices": ["Leaning your head forward", "Your feet, with the back foot pushing", "A big jump", "Reaching with your arm"],
+        "answer": 1,
+        "explain": "The feet carry the body in; leaning the head forward leaves it in range and off balance."
+      },
+      {
+        "q": "How far should you step out?",
+        "choices": ["As far as possible", "Just enough to be out of range", "Not at all", "Until you hit a wall"],
+        "answer": 1,
+        "explain": "Small, purposeful steps save energy and keep you close enough to come back in."
+      }
+    ],
+    "storyboard": [
+      "Side view: a figure stands just out of range of a hanging bag; a dashed line marks the range.",
+      "Back foot pushes, front foot slides in, back foot follows; a light jab lands as the front foot touches down.",
+      "Front foot pushes, back foot steps out first, front follows; the figure is back behind the dashed line, guard up.",
+      "Wrong version: the head leans in, feet stay put; a red highlight shows the head inside range.",
+      "Rhythm montage: quick in-out, pause, double jab and out. Caption: 'small, quick, with purpose'."
+    ],
+    "sources": [
+      {"title": "Footwork: Moving In and Out", "publisher": "MyBoxingCoach", "url": "https://www.myboxingcoach.com/footwork-moving-in-and-out"},
+      {"title": "Beginner Footwork Basics Tutorial For Boxing & Kickboxing", "publisher": "FightCamp", "url": "https://blog.joinfightcamp.com/training/beginner-footwork-basics-tutorial-for-boxing-kickboxing/"},
+      {"title": "Basic Boxing Footwork Strategy", "publisher": "ExpertBoxing", "url": "https://expertboxing.com/basic-boxing-footwork-strategy"},
+      {"title": "Basic Boxing Footwork Drills", "publisher": "ExpertBoxing", "url": "https://expertboxing.com/basic-boxing-footwork-drills"},
+      {"title": "Boxing (Edwin L. Haislet, 1940), Ch. IV Fundamental Footwork", "publisher": "A.S. Barnes / Internet Archive", "url": "https://ia902704.us.archive.org/35/items/Boxing/Boxing_by_Edwin_Haislet.pdf"},
+      {"title": "Fundamentals of Footwork", "publisher": "Title Boxing", "url": "https://www.titleboxing.com/news/fundamentals-of-footwork"}
+    ]
+  }
+]
