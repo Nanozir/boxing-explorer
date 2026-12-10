@@ -57,6 +57,13 @@ Last updated: 2026-12-08, Phase 1 in progress.
 - Signature: category codes (PN-06), "Round N" section headers on detail pages, drill cards with big time/reps, solo tags (Fine alone / Alone, with care / Needs a partner), beginner path (19 steps in 8 stages), drill of the day, stance foot map.
 - Routes: #, #start, #all, #about, #<category key> (stance-guard footwork punches combinations drills conditioning safety), #<entry id>.
 
+### Phase 2 design pass (2026-12-10), from the user's reference (`research/design-reference.jpg`: Knockout, Combat, Boxing Day-type templates; user wants the general style only)
+- Italic Barlow Condensed 800 for h1/h2, card titles, stats, timers.
+- Home hero: text left, photo in a slanted panel right (clip-path, from 52% at ≥901 px), red skewed slash on the panel edge, giant outline "ROUND 1" behind (STR.heroBig). Full-bleed dim photo under 900 px.
+- Buttons and jump buttons skewed -10deg. Section labels get a short red skewed bar.
+- Category tiles have photo backgrounds (class `pt` — NOT `ph`, which is Phosphor's icon-font class and garbles text).
+- Detail band: giant outline entry number (e.g. 06) right, red skewed bar under the title.
+
 ## 7. Next
 - Phase 2: films (jab, stance, 1-2, pivot first), design polish against the user's screenshot (ask for it), better photos for uppercut/pivot.
 - Phase 3: Swedish language (add STR.sv + data.sv.json; the language select appears automatically when STR has 2+ languages), round timer, drill of the day page, compare techniques, rules/history.
