@@ -27,7 +27,7 @@ Last updated: 2026-12-08, Phase 1 in progress.
 - Commit trailers: `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>` and `Claude-Session: https://claude.ai/code/session_01HGSJPud5xGttpBDBwspPtG`. git user.name `NanPan`.
 
 - **Live site** (private claude.ai artifact, owner-only): https://claude.ai/artifact/5G6jE6dK39nJSottXfvP55
-  - slug `22803dc0-3dab-4cde-b2e3-c8674b3a7fac`, version `1796734206-44d1`, read mode `owner`.
+  - slug `22803dc0-3dab-4cde-b2e3-c8674b3a7fac`, version `1796883386-88ec`, read mode `owner`.
   - Publish with `mcp__claude-artifacts__publish_files` (patch mode), passing slug + base_version. Only publish files actually used (hero-1/2 are not).
 
 ## 4. Files
